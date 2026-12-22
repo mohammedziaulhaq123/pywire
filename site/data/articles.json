@@ -1,0 +1,3160 @@
+{
+ "generated": "2026-12-22T16:52:32.863272+00:00",
+ "topics": {
+  "python": "Python",
+  "web": "Web & APIs",
+  "data": "Data & Science",
+  "ai": "AI & ML",
+  "agents": "LLMs & Agents",
+  "mcp": "MCP",
+  "security": "Security",
+  "community": "Community"
+ },
+ "sources": [
+  {
+   "name": "Python Insider",
+   "url": "https://blog.python.org/feeds/posts/default?alt=rss",
+   "topic": "python",
+   "live": true,
+   "count": 15
+  },
+  {
+   "name": "PSF Blog",
+   "url": "https://pyfound.blogspot.com/feeds/posts/default?alt=rss",
+   "topic": "community",
+   "live": true,
+   "count": 15
+  },
+  {
+   "name": "Real Python",
+   "url": "https://realpython.com/atom.xml",
+   "topic": "python",
+   "live": true,
+   "count": 15
+  },
+  {
+   "name": "PyCoder's Weekly",
+   "url": "https://pycoders.com/feed",
+   "topic": "python",
+   "live": true,
+   "count": 3
+  },
+  {
+   "name": "Planet Python",
+   "url": "https://planetpython.org/rss20.xml",
+   "topic": "python",
+   "live": true,
+   "count": 15
+  },
+  {
+   "name": "Talk Python",
+   "url": "https://talkpython.fm/episodes/rss",
+   "topic": "community",
+   "live": true,
+   "count": 15
+  },
+  {
+   "name": "Python Bytes",
+   "url": "https://pythonbytes.fm/episodes/rss",
+   "topic": "community",
+   "live": true,
+   "count": 15
+  },
+  {
+   "name": "PyPI Blog",
+   "url": "https://blog.pypi.org/feed_rss_created.xml",
+   "topic": "security",
+   "live": true,
+   "count": 15
+  },
+  {
+   "name": "Astral",
+   "url": "https://astral.sh/blog/rss.xml",
+   "topic": "python",
+   "live": true,
+   "count": 15
+  },
+  {
+   "name": "CPython Releases",
+   "url": "https://github.com/python/cpython/releases.atom",
+   "topic": "python",
+   "live": true,
+   "count": 10
+  },
+  {
+   "name": "Django Weblog",
+   "url": "https://www.djangoproject.com/rss/weblog/",
+   "topic": "web",
+   "live": true,
+   "count": 10
+  },
+  {
+   "name": "Pyodide Blog",
+   "url": "https://blog.pyodide.org/index.xml",
+   "topic": "web",
+   "live": true,
+   "count": 15
+  },
+  {
+   "name": "Quansight Labs",
+   "url": "https://labs.quansight.org/rss.xml",
+   "topic": "data",
+   "live": false,
+   "count": 0
+  },
+  {
+   "name": "Polars Blog",
+   "url": "https://pola.rs/rss.xml",
+   "topic": "data",
+   "live": true,
+   "count": 15
+  },
+  {
+   "name": "Hugging Face",
+   "url": "https://huggingface.co/blog/feed.xml",
+   "topic": "ai",
+   "live": true,
+   "count": 15
+  },
+  {
+   "name": "PyTorch Blog",
+   "url": "https://pytorch.org/blog/feed/",
+   "topic": "ai",
+   "live": true,
+   "count": 10
+  },
+  {
+   "name": "Google Research",
+   "url": "https://research.google/blog/rss/",
+   "topic": "ai",
+   "live": true,
+   "count": 15
+  },
+  {
+   "name": "OpenAI News",
+   "url": "https://openai.com/news/rss.xml",
+   "topic": "agents",
+   "live": true,
+   "count": 15
+  },
+  {
+   "name": "BAIR Blog",
+   "url": "https://bair.berkeley.edu/blog/feed.xml",
+   "topic": "ai",
+   "live": true,
+   "count": 10
+  },
+  {
+   "name": "Simon Willison",
+   "url": "https://simonwillison.net/atom/everything/",
+   "topic": "agents",
+   "live": true,
+   "count": 15
+  },
+  {
+   "name": "Lilian Weng",
+   "url": "https://lilianweng.github.io/index.xml",
+   "topic": "ai",
+   "live": true,
+   "count": 15
+  },
+  {
+   "name": "MCP Python SDK",
+   "url": "https://github.com/modelcontextprotocol/python-sdk/releases.atom",
+   "topic": "mcp",
+   "live": true,
+   "count": 10
+  },
+  {
+   "name": "FastMCP",
+   "url": "https://github.com/jlowin/fastmcp/releases.atom",
+   "topic": "mcp",
+   "live": true,
+   "count": 10
+  }
+ ],
+ "releases": [
+  {
+   "package": "fastmcp",
+   "version": "4.2.11",
+   "url": "https://pypi.org/project/fastmcp/",
+   "published": "2026-12-22T05:11:42+00:00"
+  },
+  {
+   "package": "anthropic",
+   "version": "2.24.0",
+   "url": "https://pypi.org/project/anthropic/",
+   "published": "2026-12-21T19:32:26+00:00"
+  },
+  {
+   "package": "fastapi",
+   "version": "0.168.4",
+   "url": "https://pypi.org/project/fastapi/",
+   "published": "2026-12-21T14:34:55+00:00"
+  },
+  {
+   "package": "jax",
+   "version": "0.12.2",
+   "url": "https://pypi.org/project/jax/",
+   "published": "2026-12-21T10:14:51+00:00"
+  },
+  {
+   "package": "langchain",
+   "version": "1.7.1",
+   "url": "https://pypi.org/project/langchain/",
+   "published": "2026-12-21T06:49:43+00:00"
+  },
+  {
+   "package": "mcp",
+   "version": "2.4.0",
+   "url": "https://pypi.org/project/mcp/",
+   "published": "2026-12-18T23:43:52+00:00"
+  },
+  {
+   "package": "openai",
+   "version": "3.74.1",
+   "url": "https://pypi.org/project/openai/",
+   "published": "2026-12-18T21:49:50+00:00"
+  },
+  {
+   "package": "uv",
+   "version": "0.14.0",
+   "url": "https://pypi.org/project/uv/",
+   "published": "2026-12-17T22:56:35+00:00"
+  },
+  {
+   "package": "ruff",
+   "version": "0.17.8",
+   "url": "https://pypi.org/project/ruff/",
+   "published": "2026-12-17T17:06:41+00:00"
+  },
+  {
+   "package": "torch",
+   "version": "2.16.0",
+   "url": "https://pypi.org/project/torch/",
+   "published": "2026-12-17T15:29:08+00:00"
+  },
+  {
+   "package": "transformers",
+   "version": "5.27.1",
+   "url": "https://pypi.org/project/transformers/",
+   "published": "2026-12-11T15:38:10+00:00"
+  },
+  {
+   "package": "scikit-learn",
+   "version": "1.10.0",
+   "url": "https://pypi.org/project/scikit-learn/",
+   "published": "2026-12-09T17:57:48+00:00"
+  },
+  {
+   "package": "vllm",
+   "version": "0.35.0",
+   "url": "https://pypi.org/project/vllm/",
+   "published": "2026-12-08T11:12:02+00:00"
+  },
+  {
+   "package": "numpy",
+   "version": "2.6.0rc1",
+   "url": "https://pypi.org/project/numpy/",
+   "published": "2026-12-08T10:05:07+00:00"
+  },
+  {
+   "package": "django",
+   "version": "5.2.20",
+   "url": "https://pypi.org/project/django/",
+   "published": "2026-12-02T12:55:05+00:00"
+  },
+  {
+   "package": "pandas",
+   "version": "3.1.2",
+   "url": "https://pypi.org/project/pandas/",
+   "published": "2026-11-30T17:12:33+00:00"
+  },
+  {
+   "package": "polars",
+   "version": "2.2.0",
+   "url": "https://pypi.org/project/polars/",
+   "published": "2026-11-24T18:15:56+00:00"
+  },
+  {
+   "package": "pydantic",
+   "version": "2.14.4",
+   "url": "https://pypi.org/project/pydantic/",
+   "published": "2026-11-19T12:57:37+00:00"
+  },
+  {
+   "package": "llama-index",
+   "version": "0.14.26",
+   "url": "https://pypi.org/project/llama-index/",
+   "published": "2026-11-13T22:38:11+00:00"
+  },
+  {
+   "package": "flask",
+   "version": "3.1.3",
+   "url": "https://pypi.org/project/flask/",
+   "published": "2026-02-19T05:00:56+00:00"
+  }
+ ],
+ "articles": [
+  {
+   "title": "Embedding-free topic discovery in Google Shopping",
+   "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+   "summary": "Machine Intelligence",
+   "source": "Google Research",
+   "topic": "ai",
+   "published": "2026-12-22T15:57:40+00:00",
+   "related": [],
+   "id": 1
+  },
+  {
+   "title": "Doug Hellmann: sphinxcontrib-spelling 9.0.0",
+   "url": "https://doughellmann.com/releases/sphinxcontrib-spelling-9-0-0/",
+   "summary": "What’s new in 9.0.0? Prepare 9.0.0 release (contributions by Copilot) build: require Python 3.14 or newer (contributions by Copilot) Allow spaces around commas between word list filenames (contributions by lvuping) Keep checking contractions after their first…",
+   "source": "Planet Python",
+   "topic": "python",
+   "published": "2026-12-22T15:24:00+00:00",
+   "related": [],
+   "id": 2
+  },
+  {
+   "title": "Python's zipfile: Manipulate Your ZIP Files Efficiently",
+   "url": "https://realpython.com/python-zipfile/",
+   "summary": "Use Python's zipfile module to read, write, compress, and extract ZIP files, with hands-on examples built on the standard library.",
+   "source": "Real Python",
+   "topic": "python",
+   "published": "2026-12-22T14:00:00+00:00",
+   "related": [],
+   "id": 3
+  },
+  {
+   "title": "Build a Social Network With Django – Part 1",
+   "url": "https://realpython.com/django-social-network-1/",
+   "summary": "Build a Django social network for your portfolio. You'll extend the User model with profiles, tailor the admin, and create profiles with signals.",
+   "source": "Real Python",
+   "topic": "web",
+   "published": "2026-12-22T14:00:00+00:00",
+   "related": [],
+   "id": 4
+  },
+  {
+   "title": "Build a Django Front End With Bulma – Part 2",
+   "url": "https://realpython.com/django-social-front-end-2/",
+   "summary": "Continue building a Django social network with routing, views, and templates, then style the Django front end using the Bulma CSS framework.",
+   "source": "Real Python",
+   "topic": "web",
+   "published": "2026-12-22T14:00:00+00:00",
+   "related": [],
+   "id": 5
+  },
+  {
+   "title": "Using the Python defaultdict Type for Handling Missing Keys",
+   "url": "https://realpython.com/python-defaultdict/",
+   "summary": "Learn how the Python defaultdict type handles missing keys, and use it to group, count, and accumulate values in your dictionaries.",
+   "source": "Real Python",
+   "topic": "python",
+   "published": "2026-12-22T14:00:00+00:00",
+   "related": [],
+   "id": 6
+  },
+  {
+   "title": "Draw the Mandelbrot Set in Python",
+   "url": "https://realpython.com/mandelbrot-set-python/",
+   "summary": "Visualize the famous Mandelbrot set with Python's Matplotlib and Pillow, and learn to draw the fractal in black and white, grayscale, and color.",
+   "source": "Real Python",
+   "topic": "data",
+   "published": "2026-12-22T14:00:00+00:00",
+   "related": [],
+   "id": 7
+  },
+  {
+   "title": "Build a Command-Line To-Do App With Python and Typer",
+   "url": "https://realpython.com/python-typer-cli/",
+   "summary": "Create a command-line to-do app with Python and Typer. You'll learn the basics of Typer, a versatile library for building CLI applications.",
+   "source": "Real Python",
+   "topic": "python",
+   "published": "2026-12-22T14:00:00+00:00",
+   "related": [],
+   "id": 8
+  },
+  {
+   "title": "The Python math Module: Everything You Need to Know",
+   "url": "https://realpython.com/python-math-module/",
+   "summary": "Learn to use the Python math module for constants, factorials, powers, and logarithms, and see how it compares to cmath and NumPy.",
+   "source": "Real Python",
+   "topic": "data",
+   "published": "2026-12-22T14:00:00+00:00",
+   "related": [],
+   "id": 9
+  },
+  {
+   "title": "Django Templates: Implementing Custom Tags and Filters",
+   "url": "https://realpython.com/django-template-custom-tags-filters/",
+   "summary": "Write your own Django template custom tags and filters, including simple tags, inclusion tags, block tags, and autoescape-aware filters.",
+   "source": "Real Python",
+   "topic": "web",
+   "published": "2026-12-22T14:00:00+00:00",
+   "related": [],
+   "id": 10
+  },
+  {
+   "title": "Build and Handle POST Requests in Django – Part 3",
+   "url": "https://realpython.com/django-social-post-3/",
+   "summary": "Handle Django POST requests with follow and unfollow buttons, then add a model for short text posts to the social network you're building.",
+   "source": "Real Python",
+   "topic": "web",
+   "published": "2026-12-22T14:00:00+00:00",
+   "related": [],
+   "id": 11
+  },
+  {
+   "title": "Build and Submit HTML Forms With Django – Part 4",
+   "url": "https://realpython.com/django-social-forms-4/",
+   "summary": "Finish your social network by building Django forms in this tutorial. You'll submit dweets, display helpful error messages, and set up dynamic URLs.",
+   "source": "Real Python",
+   "topic": "web",
+   "published": "2026-12-22T14:00:00+00:00",
+   "related": [],
+   "id": 12
+  },
+  {
+   "title": "Creating a Hash Table in Python Using TDD",
+   "url": "https://realpython.com/courses/creating-hash-table-python-tdd/",
+   "summary": "Build a hash table in Python from scratch with test-driven development, from hash functions to collisions and resizing by the load factor.",
+   "source": "Real Python",
+   "topic": "python",
+   "published": "2026-12-22T14:00:00+00:00",
+   "related": [],
+   "id": 13
+  },
+  {
+   "title": "Quiz: Creating a Hash Table in Python Using TDD",
+   "url": "https://realpython.com/quizzes/creating-hash-table-python-tdd/",
+   "summary": "Test your understanding of hash tables in Python, from hash functions and test-driven development with pytest to collisions and resizing.",
+   "source": "Real Python",
+   "topic": "python",
+   "published": "2026-12-22T12:00:00+00:00",
+   "related": [],
+   "id": 14
+  },
+  {
+   "title": "Quiz: HTTP Requests With Python's urllib.request",
+   "url": "https://realpython.com/quizzes/python-urllib-request/",
+   "summary": "Check your understanding of HTTP requests with Python's urllib.request, from reading headers to decoding response bytes into text, files, and JSON.",
+   "source": "Real Python",
+   "topic": "python",
+   "published": "2026-12-22T12:00:00+00:00",
+   "related": [],
+   "id": 15
+  },
+  {
+   "title": "FastMCP @prefecthq/fastmcp-ts@1.20.1",
+   "url": "https://github.com/PrefectHQ/fastmcp/releases/tag/%40prefecthq%2Ffastmcp-ts%401.20.1",
+   "summary": "Patch Changes 1086c69 : AnthropicSamplingAdapter now keeps the tools and sends tool_choice: { type: \"none\" } when a sampling request asks for toolChoice: { mode: \"none\" } . It used to drop tools , so a follow-up after a tool loop, with tool_use and…",
+   "source": "FastMCP",
+   "topic": "mcp",
+   "published": "2026-12-22T06:16:41+00:00",
+   "related": [],
+   "id": 16
+  },
+  {
+   "title": "FastMCP v4.2.11: Mistaken Identity",
+   "url": "https://github.com/PrefectHQ/fastmcp/releases/tag/v4.2.11",
+   "summary": "This release ships security fixes for the client, background tasks, OAuth servers, resource templates and response caching. Upgrade fastmcp-tasks along with fastmcp if you run tools as tasks. FastMCP 3.x users should upgrade to 3.4.17. Background tasks on…",
+   "source": "FastMCP",
+   "topic": "mcp",
+   "published": "2026-12-22T05:09:57+00:00",
+   "related": [],
+   "id": 17
+  },
+  {
+   "title": "FastMCP v3.4.17: Special Delivery",
+   "url": "https://github.com/PrefectHQ/fastmcp/releases/tag/v3.4.17",
+   "summary": "This release ships security fixes for the client, OAuth servers, background tasks, resource templates and response caching. FastMCP's OAuth routes answer request bodies over 4 MiB with 413. The client refreshes a stored token only at the server that issued…",
+   "source": "FastMCP",
+   "topic": "mcp",
+   "published": "2026-12-22T05:09:55+00:00",
+   "related": [],
+   "id": 18
+  },
+  {
+   "title": "Opening an OpenAI Office in Canada",
+   "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+   "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+   "source": "OpenAI News",
+   "topic": "agents",
+   "published": "2026-12-22T00:00:00+00:00",
+   "related": [],
+   "id": 19
+  },
+  {
+   "title": "Quoting Artificial Analysis",
+   "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+   "summary": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3…",
+   "source": "Simon Willison",
+   "topic": "agents",
+   "published": "2026-12-21T23:59:32+00:00",
+   "related": [],
+   "id": 20
+  },
+  {
+   "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+   "summary": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x…",
+   "source": "Simon Willison",
+   "topic": "agents",
+   "published": "2026-12-21T23:47:39+00:00",
+   "related": [],
+   "id": 21
+  },
+  {
+   "title": "Hardening Neural Networks for Space",
+   "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+   "summary": "With recent excitement on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments—places where the hardware itself is hard to protect, like spacecraft, particle…",
+   "source": "BAIR Blog",
+   "topic": "ai",
+   "published": "2026-12-21T21:30:00+00:00",
+   "related": [],
+   "id": 22
+  },
+  {
+   "title": "\"Michael Kennedy's Thoughts on Technology\": Programming Language Popularity, Visualized as Gravity",
+   "url": "https://mkennedy.codes/posts/language-popularity-as-seen-through-gravity/",
+   "summary": "tl;dr; Programming language popularity works like gravity: the more mass a language has (developers, libraries, code), the harder it pulls in more, and AI coding tools are accelerating that pull. Agentic coding is changing the programming landscape rapidly.…",
+   "source": "Planet Python",
+   "topic": "python",
+   "published": "2026-12-21T21:13:03+00:00",
+   "related": [],
+   "id": 23
+  },
+  {
+   "title": "Learning Continually from Inference Compute",
+   "url": "https://bair.berkeley.edu/blog/2026/12/21/population-serving/",
+   "summary": "Figure 1. Population serving. Left: today, every user is served the exact same model, and the compute spent serving it is not reused. Right: we propose population serving, where (1) we add a small amount of Gaussian noise to a common source model \\(\\theta_t\\)…",
+   "source": "BAIR Blog",
+   "topic": "ai",
+   "published": "2026-12-21T20:54:00+00:00",
+   "related": [],
+   "id": 24
+  },
+  {
+   "title": "Datasette Files (Datasette Advent Day 21)",
+   "url": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+   "summary": "Datasette Files (Datasette Advent Day 21) datasette-files is a plugin that adds file storage and management to Datasette. File content is stored in a BLOB table, on the filesystem, or in object storage using plugins like datasette-files-s3 . Files can be…",
+   "source": "Simon Willison",
+   "topic": "agents",
+   "published": "2026-12-21T20:27:51+00:00",
+   "related": [],
+   "id": 25
+  },
+  {
+   "title": "FastMCP v4.2.11a1: Event Horizon",
+   "url": "https://github.com/PrefectHQ/fastmcp/releases/tag/v4.2.11a1",
+   "summary": "Events can now span processes. RemoteEventLog points emit() and events/poll at one HTTP service, so a client resumes from its cursor whichever replica answers and across restarts. Set FASTMCP_EVENTS_REMOTE_URL to select it without changing server code; an…",
+   "source": "FastMCP",
+   "topic": "mcp",
+   "published": "2026-12-21T19:21:49+00:00",
+   "related": [],
+   "id": 26
+  },
+  {
+   "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+   "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+   "summary": "",
+   "source": "Hugging Face",
+   "topic": "ai",
+   "published": "2026-12-21T18:12:39+00:00",
+   "related": [],
+   "id": 27
+  },
+  {
+   "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+   "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+   "summary": "",
+   "source": "Hugging Face",
+   "topic": "agents",
+   "published": "2026-12-21T17:08:49+00:00",
+   "related": [],
+   "id": 28
+  },
+  {
+   "title": "The Python Coding Stack: 6. What Does an Agent Actually Remember?",
+   "url": "https://notes.the-near-future.com/p/6-what-does-an-agent-actually-remember",
+   "summary": "In Chapter 5 of Agents Unpacked , Monty and I explored how to check what an agent has actually achieved. This time, I want to return to a project without explaining it all again. An assistant that remembers earlier decisions can do more than recall a…",
+   "source": "Planet Python",
+   "topic": "agents",
+   "published": "2026-12-21T16:19:24+00:00",
+   "related": [],
+   "id": 29
+  },
+  {
+   "title": "Customizing PyTorch Linux Wheels for Managed Software Stacks",
+   "url": "https://pytorch.org/blog/customizing-pytorch-linux-wheels-for-managed-software-stacks/",
+   "summary": "TL;DR PyTorch now supports customizing runtime dependency packaging for downstream Linux wheels through a user-provided hook. For deployments with independently managed accelerator software stacks, distributors can bundle selected libraries and... The post…",
+   "source": "PyTorch Blog",
+   "topic": "ai",
+   "published": "2026-12-21T14:03:10+00:00",
+   "related": [],
+   "id": 30
+  },
+  {
+   "title": "Introducing OpenAI Voyager",
+   "url": "https://openai.com/index/voyager",
+   "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+   "source": "OpenAI News",
+   "topic": "agents",
+   "published": "2026-12-21T14:00:00+00:00",
+   "related": [],
+   "id": 31
+  },
+  {
+   "title": "MCP Python SDK v2.4.1 - Bounded JSON decoding, elicitation lists, and Rich logging",
+   "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.1",
+   "summary": "⚡ Bounded JSON decoding, elicitation lists, and Rich logging mcp 2.4.1 tightens request parsing and logging bounds on the 2.x line and refreshes the getting-started documentation. pip install --upgrade mcp==2.4.1 Decode 2026-07-28 Streamable HTTP bodies with…",
+   "source": "MCP Python SDK",
+   "topic": "mcp",
+   "published": "2026-12-21T13:21:11+00:00",
+   "related": [],
+   "id": 32
+  },
+  {
+   "title": "MCP Python SDK v1.30.1 - Validation, OAuth, logging, and error handling fixes",
+   "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v1.30.1",
+   "summary": "⚡ Maintenance fixes for validation, OAuth, logging, and error handling mcp 1.30.1 is a maintenance release of the 1.x line ( 2.x is the current stable line; 1.x docs live at https://py.sdk.modelcontextprotocol.io/v1/ ). It speeds up Pydantic and OAuth scope…",
+   "source": "MCP Python SDK",
+   "topic": "mcp",
+   "published": "2026-12-21T13:21:10+00:00",
+   "related": [],
+   "id": 33
+  },
+  {
+   "title": "Quiz: AI Red Teaming in Python: Attack Your LLM Agent With PyRIT",
+   "url": "https://realpython.com/quizzes/ai-red-teaming/",
+   "summary": "Test your understanding of AI red teaming in Python with PyRIT, from prompt injection probes to scoring replies and verifying fixes.",
+   "source": "Real Python",
+   "topic": "agents",
+   "published": "2026-12-21T12:00:00+00:00",
+   "related": [],
+   "id": 34
+  },
+  {
+   "title": "Quiz: Using Python datetime to Work With Dates and Times",
+   "url": "https://realpython.com/quizzes/python-datetime/",
+   "summary": "Practice working with dates and times in Python, from parsing strings and handling time zones to date arithmetic with timedelta and relativedelta.",
+   "source": "Real Python",
+   "topic": "python",
+   "published": "2026-12-21T12:00:00+00:00",
+   "related": [],
+   "id": 35
+  },
+  {
+   "title": "Django Weblog: 2026 Code of Conduct Transparency Report",
+   "url": "https://www.djangoproject.com/weblog/2026/dec/21/2026-coc-transparency-report/",
+   "summary": "The Code of Conduct Working Group received 4 reports and met 11 times in 2026. This transparency report is a brief account of how those reports were handled, along with the changes the group made this year. The working group conducts business in several ways.…",
+   "source": "Planet Python",
+   "topic": "web",
+   "published": "2026-12-21T08:05:30+00:00",
+   "related": [],
+   "id": 36
+  },
+  {
+   "title": "GPT-Ada helps physicists make progress on decades-old problems",
+   "url": "https://openai.com/index/gpt-ada-physics",
+   "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+   "source": "OpenAI News",
+   "topic": "agents",
+   "published": "2026-12-21T06:00:00+00:00",
+   "related": [],
+   "id": 37
+  },
+  {
+   "title": "The next generation of game development",
+   "url": "https://openai.com/index/next-generation-game-development",
+   "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+   "source": "OpenAI News",
+   "topic": "agents",
+   "published": "2026-12-21T05:44:00+00:00",
+   "related": [],
+   "id": 38
+  },
+  {
+   "title": "FastMCP @prefecthq/fastmcp-ts@1.20.0",
+   "url": "https://github.com/PrefectHQ/fastmcp/releases/tag/%40prefecthq%2Ffastmcp-ts%401.20.0",
+   "summary": "Minor Changes 9c298d4 : Client supports the MCP Events extension (SEP-3415). Opt in with capabilities.extensions[EVENTS_EXTENSION_ID] , then call listEvents() to see a server's event types and subscribeEvents() to receive their events. The subscription picks…",
+   "source": "FastMCP",
+   "topic": "mcp",
+   "published": "2026-12-21T01:00:21+00:00",
+   "related": [],
+   "id": 39
+  },
+  {
+   "title": "scikit-learn: scikit-learn release 1.10: categorical trees, sparse GLMs, faster fits",
+   "url": "https://blog.scikit-learn.org/updates/release-1-10/",
+   "summary": "Author: Dea María Léon Decision trees and random forests now speak categories Tabular data is full of categories: countries, product types, payment methods, colors. Decision trees are the go-to model for tabular data. Yet until now, scikit-learn’s…",
+   "source": "Planet Python",
+   "topic": "python",
+   "published": "2026-12-21T00:00:00+00:00",
+   "related": [],
+   "id": 40
+  },
+  {
+   "title": "HoloViz: Panel 1.12.0 Release",
+   "url": "https://blog.holoviz.org/posts/panel_release_1.12/",
+   "summary": "",
+   "source": "Planet Python",
+   "topic": "python",
+   "published": "2026-12-21T00:00:00+00:00",
+   "related": [],
+   "id": 41
+  },
+  {
+   "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+   "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+   "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+   "source": "OpenAI News",
+   "topic": "agents",
+   "published": "2026-12-21T00:00:00+00:00",
+   "related": [],
+   "id": 42
+  },
+  {
+   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+   "source": "OpenAI News",
+   "topic": "security",
+   "published": "2026-12-21T00:00:00+00:00",
+   "related": [],
+   "id": 43
+  },
+  {
+   "title": "The Web Component (Datasette Advent Day 20)",
+   "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+   "summary": "The <datasette-lite> Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently, self-hosting Datasette Lite on your own…",
+   "source": "Simon Willison",
+   "topic": "agents",
+   "published": "2026-12-20T22:50:17+00:00",
+   "related": [],
+   "id": 44
+  },
+  {
+   "title": "Mike C. Fletcher: Wayland Direct to Hardware Encoding",
+   "url": "http://blog.vrplumber.com/b/2026/12/20/wayland-direct-to-hardware-encoding/",
+   "summary": "So I created a little spike test that creates a captive Wayland desktop that lets you capture the output from another application directly into a GPU buffer. It builds on pyopengl-video's encoder framework and is obviously currently only Linux. \"Why?\", you…",
+   "source": "Planet Python",
+   "topic": "python",
+   "published": "2026-12-20T07:34:58+00:00",
+   "related": [],
+   "id": 45
+  },
+  {
+   "title": "LernerPython blog, from Reuven Lerner: Python dateparser: Returning timezone-aware datetimes",
+   "url": "https://lernerpython.com/2026/12/20/python-dateparser-returning-timezone-aware-datetimes/",
+   "summary": "Using “dateparser” in Python, and want a timezone-aware value returned? Use the setting: parse('2 days ago') # returns naive parse('2 days ago', settings={'RETURN_AS_TIMEZONE_AWARE': True}) # returns aware The post Python dateparser: Returning timezone-aware…",
+   "source": "Planet Python",
+   "topic": "python",
+   "published": "2026-12-20T07:00:00+00:00",
+   "related": [],
+   "id": 46
+  },
+  {
+   "title": "Seth Michael Larson: How does your timezone affect CVE dwell times?",
+   "url": "https://sethmlarson.dev/how-does-your-timezone-affect-cve-dwell-times?utm_campaign=rss",
+   "summary": "I just returned from South Korea and Japan to present about open source security and vulnerabilities to local Python communities. “Agent swarms” exploiting vulnerabilities to hack companies were top-of-mind for many folks I spoke to. One topic that came up…",
+   "source": "Planet Python",
+   "topic": "security",
+   "published": "2026-12-20T00:00:00+00:00",
+   "related": [],
+   "id": 47
+  },
+  {
+   "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+   "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+   "summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed…",
+   "source": "Simon Willison",
+   "topic": "agents",
+   "published": "2026-12-19T23:56:01+00:00",
+   "related": [],
+   "id": 48
+  },
+  {
+   "title": "Quoting Maciej Cegłowski",
+   "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+   "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative…",
+   "source": "Simon Willison",
+   "topic": "agents",
+   "published": "2026-12-19T21:53:24+00:00",
+   "related": [],
+   "id": 49
+  },
+  {
+   "title": "Patrick Altman: How We Build Software with Coding Agents",
+   "url": "https://wedgworth.dev/how-we-build-software-with-coding-agents/",
+   "summary": "This past week, I reviewed how our coding agents were set up in Stark, our operations app. Many of our team rules were not in the repo. They lived in my user-level CLAUDE.md and in private notes. My teammates&apos agents did not see them, and neither did my…",
+   "source": "Planet Python",
+   "topic": "agents",
+   "published": "2026-12-19T20:08:14+00:00",
+   "related": [],
+   "id": 50
+  },
+  {
+   "title": "Doug Hellmann: sphinxcontrib-spelling 8.1.0",
+   "url": "https://doughellmann.com/releases/sphinxcontrib-spelling-8-1-0/",
+   "summary": "What’s new in 8.1.0? update changelog for 8.1.0 release Use trusted publishing for PyPI releases (contributions by Copilot) Fix PyPI publishing action ref (contributions by Copilot) fix merge conflicts in history file Document merge queue test requirement…",
+   "source": "Planet Python",
+   "topic": "python",
+   "published": "2026-12-19T15:47:07+00:00",
+   "related": [],
+   "id": 51
+  },
+  {
+   "title": "MCP Python SDK v2.4.0 - New OAuth client, Skills, extensions API, and middleware",
+   "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.0",
+   "summary": "🔐 New OAuth client, Skills, extensions API, and middleware mcp 2.4.0 introduces a batteries-included OAuth client ( mcp.client.oauth ), provisional Agent Skills support, public extension points for custom protocol methods and middleware, and Python 3.15…",
+   "source": "MCP Python SDK",
+   "topic": "mcp",
+   "published": "2026-12-19T12:58:27+00:00",
+   "related": [],
+   "id": 52
+  },
+  {
+   "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
+   "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+   "summary": "Machine Intelligence",
+   "source": "Google Research",
+   "topic": "ai",
+   "published": "2026-12-18T22:05:00+00:00",
+   "related": [],
+   "id": 53
+  },
+  {
+   "title": "Capturing a Diffusion Trajectory in a CUDA Graph Inside a Running Speech Service",
+   "url": "https://pytorch.org/blog/capturing-a-diffusion-trajectory-in-a-cuda-graph-inside-a-running-speech-service/",
+   "summary": "TL;DR torch.cuda.graph is simple to use in an isolated benchmark. Our harder lesson came when we moved a captured graph into a service where other work runs on other threads.... The post Capturing a Diffusion Trajectory in a CUDA Graph Inside a Running Speech…",
+   "source": "PyTorch Blog",
+   "topic": "ai",
+   "published": "2026-12-18T21:55:35+00:00",
+   "related": [],
+   "id": 54
+  },
+  {
+   "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+   "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+   "summary": "Search open data portals and import data into Datasette (Datasette Advent Day 18) Two new plugins for Datasette Advent today: datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table…",
+   "source": "Simon Willison",
+   "topic": "agents",
+   "published": "2026-12-18T21:31:00+00:00",
+   "related": [],
+   "id": 55
+  },
+  {
+   "title": "datasette-import-from-url 0.1a1",
+   "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+   "summary": "Release: datasette-import-from-url 0.1a1 The other of the two new plugins demonstrated in today's advent video . Tags: datasette",
+   "source": "Simon Willison",
+   "topic": "agents",
+   "published": "2026-12-18T19:58:31+00:00",
+   "related": [],
+   "id": 56
+  },
+  {
+   "title": "datasette-open-data-search 0.1a0",
+   "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+   "summary": "Release: datasette-open-data-search 0.1a0 One of the two new plugins demonstrated in today's advent video . Tags: datasette",
+   "source": "Simon Willison",
+   "topic": "agents",
+   "published": "2026-12-18T19:54:46+00:00",
+   "related": [],
+   "id": 57
+  },
+  {
+   "title": "Mathematical proof discovery with Gemini",
+   "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+   "summary": "Algorithms & Theory",
+   "source": "Google Research",
+   "topic": "agents",
+   "published": "2026-12-18T19:40:00+00:00",
+   "related": [],
+   "id": 58
+  },
+  {
+   "title": "PyTorch and vLLM partner with Hugging Face on Xet-optimized container images",
+   "url": "https://pytorch.org/blog/pytorch-and-vllm-partner-with-hugging-face-on-xet-optimized-container-images/",
+   "summary": "TL;DR PyTorch and vLLM are partnering with Hugging Face on the release of the Hugging Face Xet-optimized container registry, cr.hf.co, which is now available to all. PyTorch’s nightly, CI and... The post PyTorch and vLLM partner with Hugging Face on…",
+   "source": "PyTorch Blog",
+   "topic": "ai",
+   "published": "2026-12-18T18:57:04+00:00",
+   "related": [],
+   "id": 59
+  },
+  {
+   "title": "ijson-pyodide 3.6.0.post1",
+   "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
+   "summary": "Release: ijson-pyodide 3.6.0.post1 See alse re2-pyodide the other day - the ijson Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've published this one as a stop-gap until they have their own. You can use it in…",
+   "source": "Simon Willison",
+   "topic": "agents",
+   "published": "2026-12-18T17:30:39+00:00",
+   "related": [],
+   "id": 60
+  },
+  {
+   "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+   "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+   "summary": "Health & Bioscience",
+   "source": "Google Research",
+   "topic": "ai",
+   "published": "2026-12-18T16:53:57+00:00",
+   "related": [],
+   "id": 61
+  },
+  {
+   "title": "datasette-unsafe-root-for-all 0.1a0",
+   "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
+   "summary": "Release: datasette-unsafe-root-for-all 0.1a0 A really simple Datasette plugin - here's the full implementation: from datasette import hookimpl @ hookimpl def actor_from_request (): return { \"id\" : \"root\" } I found myself wanting this for my local development…",
+   "source": "Simon Willison",
+   "topic": "agents",
+   "published": "2026-12-18T15:33:37+00:00",
+   "related": [],
+   "id": 62
+  },
+  {
+   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "url": "https://openai.com/index/human-oversight-of-ai-research",
+   "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+   "source": "OpenAI News",
+   "topic": "agents",
+   "published": "2026-12-18T11:30:00+00:00",
+   "related": [],
+   "id": 63
+  },
+  {
+   "title": "Quoting Hang Xu",
+   "url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+   "summary": "Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...] Instead of deciding what to build, designers will make…",
+   "source": "Simon Willison",
+   "topic": "agents",
+   "published": "2026-12-18T08:03:51+00:00",
+   "related": [],
+   "id": 64
+  },
+  {
+   "title": "How we built Intelligent UI in ChatGPT",
+   "url": "https://openai.com/index/how-we-built-intelligent-ui",
+   "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+   "source": "OpenAI News",
+   "topic": "agents",
+   "published": "2026-12-18T08:00:00+00:00",
+   "related": [],
+   "id": 65
+  },
+  {
+   "title": "Introducing GPT-Live-1.2 with full-duplex video",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2",
+   "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+   "source": "OpenAI News",
+   "topic": "agents",
+   "published": "2026-12-18T08:00:00+00:00",
+   "related": [],
+   "id": 66
+  },
+  {
+   "title": "llm-openai-via-codex 0.1a1",
+   "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+   "summary": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription. Tags: openai , llm",
+   "source": "Simon Willison",
+   "topic": "agents",
+   "published": "2026-12-18T07:10:13+00:00",
+   "related": [],
+   "id": 67
+  },
+  {
+   "title": "Quoting Gilad Edelman",
+   "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
+   "summary": "The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, until finally, maybe, they’ve got something good enough to send…",
+   "source": "Simon Willison",
+   "topic": "agents",
+   "published": "2026-12-18T00:27:27+00:00",
+   "related": [],
+   "id": 68
+  },
+  {
+   "title": "HoloViz: HoloViz Skills: building on what we learned",
+   "url": "https://blog.holoviz.org/posts/holoviz_skills_followup/",
+   "summary": "",
+   "source": "Planet Python",
+   "topic": "python",
+   "published": "2026-12-18T00:00:00+00:00",
+   "related": [],
+   "id": 69
+  },
+  {
+   "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+   "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+   "summary": "",
+   "source": "Hugging Face",
+   "topic": "agents",
+   "published": "2026-12-18T00:00:00+00:00",
+   "related": [],
+   "id": 70
+  },
+  {
+   "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+   "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+   "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+   "source": "OpenAI News",
+   "topic": "agents",
+   "published": "2026-12-18T00:00:00+00:00",
+   "related": [],
+   "id": 71
+  },
+  {
+   "title": "Market beyond your means",
+   "url": "https://openai.com/index/market-beyond-your-means",
+   "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+   "source": "OpenAI News",
+   "topic": "agents",
+   "published": "2026-12-18T00:00:00+00:00",
+   "related": [],
+   "id": 72
+  },
+  {
+   "title": "From better models to faster inference with Etched",
+   "url": "https://openai.com/index/faster-inference-with-etched",
+   "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+   "source": "OpenAI News",
+   "topic": "agents",
+   "published": "2026-12-18T00:00:00+00:00",
+   "related": [],
+   "id": 73
+  },
+  {
+   "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+   "url": "https://openai.com/business/customer-stories/qodo",
+   "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+   "source": "OpenAI News",
+   "topic": "agents",
+   "published": "2026-12-18T00:00:00+00:00",
+   "related": [],
+   "id": 74
+  },
+  {
+   "title": "UK mountains in the Grand Canyon",
+   "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
+   "summary": "Tool: UK mountains in the Grand Canyon When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the Brecon Beacons in Wales - the largest mountain range near where I grew up in…",
+   "source": "Simon Willison",
+   "topic": "agents",
+   "published": "2026-12-17T22:32:19+00:00",
+   "related": [],
+   "id": 75
+  },
+  {
+   "title": "Talk Python to Me: #573: Polars 2.0 and the Nanook Release",
+   "url": "https://talkpython.fm/episodes/show/573/polars-2.0-and-the-nanook-release",
+   "summary": "What happens when your data is bigger than your RAM? With pandas, you crash. Or you rewrite everything for a different framework. Ritchie Vink is back on the show. He created Polars, and Polars 2.0 just flipped a big default. Every lazy query now runs on the…",
+   "source": "Planet Python",
+   "topic": "data",
+   "published": "2026-12-17T21:15:29+00:00",
+   "related": [],
+   "id": 76
+  },
+  {
+   "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+   "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+   "summary": "",
+   "source": "Hugging Face",
+   "topic": "ai",
+   "published": "2026-12-17T19:24:18+00:00",
+   "related": [],
+   "id": 77
+  },
+  {
+   "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+   "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+   "summary": "",
+   "source": "Hugging Face",
+   "topic": "ai",
+   "published": "2026-12-17T17:52:43+00:00",
+   "related": [],
+   "id": 78
+  },
+  {
+   "title": "PyTorch 2.16 Release Blog",
+   "url": "https://pytorch.org/blog/pytorch-2-16-release-blog/",
+   "summary": "We are excited to announce the release of PyTorch® 2.16 (release notes)! The PyTorch 2.16 release features the following changes: Mooncake support in torch.distributed._transport, the new Mooncake backend can connect... The post PyTorch 2.16 Release Blog…",
+   "source": "PyTorch Blog",
+   "topic": "ai",
+   "published": "2026-12-17T17:45:48+00:00",
+   "related": [],
+   "id": 79
+  },
+  {
+   "title": "Global post-election report",
+   "url": "https://openai.com/index/global-post-election-report",
+   "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+   "source": "OpenAI News",
+   "topic": "agents",
+   "published": "2026-12-17T17:00:00+00:00",
+   "related": [],
+   "id": 80
+  },
+  {
+   "title": "Jaime Buelta: Python Automation Cookbook 3rd edition: now with AI recipes.",
+   "url": "https://wrongsideofmemphis.com/2026/07/31/python-automation-cookbook-3rd-edition-now-with-ai-recipes/",
+   "summary": "Exciting news! The third edition of the Python Automation Cookbook is out, featuring a vibrant new cover and over 100 pages of fresh AI content. Aimed at Python enthusiasts of all levels, it retains classic recipes while introducing innovative ways to…",
+   "source": "Planet Python",
+   "topic": "python",
+   "published": "2026-12-17T16:35:28+00:00",
+   "related": [],
+   "id": 81
+  },
+  {
+   "title": "Jaime Buelta: Jev webinar video",
+   "url": "https://wrongsideofmemphis.com/2026/10/21/jev-webinar-video/",
+   "summary": "I hosted a webinar on the 20th talking about the Jev model, which is a new AI decision model that works well in responding quickly to simple questions to a particular piece of information. This model has been talked about quite a lot recently when it was…",
+   "source": "Planet Python",
+   "topic": "python",
+   "published": "2026-12-17T16:32:18+00:00",
+   "related": [],
+   "id": 82
+  },
+  {
+   "title": "PyTorch Foundation Ambassador Community Highlights December 2026",
+   "url": "https://pytorch.org/blog/pytorch-foundation-ambassador-community-highlights-december-2026/",
+   "summary": "PyTorch Foundation Ambassadors continue to bring communities together around the world, creating opportunities to learn, share knowledge and contribute to the open source AI ecosystem. Building on our November Community... The post PyTorch Foundation…",
+   "source": "PyTorch Blog",
+   "topic": "ai",
+   "published": "2026-12-17T12:27:20+00:00",
+   "related": [],
+   "id": 83
+  },
+  {
+   "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+   "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+   "summary": "",
+   "source": "Hugging Face",
+   "topic": "ai",
+   "published": "2026-12-17T00:00:00+00:00",
+   "related": [],
+   "id": 84
+  },
+  {
+   "title": "SmolSwarm: learning to collaborate through self-distillation",
+   "url": "https://huggingface.co/blog/smolswarm",
+   "summary": "",
+   "source": "Hugging Face",
+   "topic": "ai",
+   "published": "2026-12-17T00:00:00+00:00",
+   "related": [],
+   "id": 85
+  },
+  {
+   "title": "PerfectTed is making AI everyone’s advantage",
+   "url": "https://openai.com/business/customer-stories/perfectted",
+   "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+   "source": "OpenAI News",
+   "topic": "agents",
+   "published": "2026-12-17T00:00:00+00:00",
+   "related": [],
+   "id": 86
+  },
+  {
+   "title": "Building planetary resilience against disease outbreaks",
+   "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
+   "summary": "Earth AI",
+   "source": "Google Research",
+   "topic": "ai",
+   "published": "2026-12-16T21:50:44+00:00",
+   "related": [],
+   "id": 87
+  },
+  {
+   "title": "Performant Profiling: Mapping CUDA Graph Kernels to Fully Qualified PyTorch Layer Names",
+   "url": "https://pytorch.org/blog/performant-profiling-mapping-cuda-graph-kernels-to-fully-qualified-pytorch-layer-names/",
+   "summary": "If you tune performance in SGLang, TensorRT-LLM, or vLLM, you’ve probably seen a profiler trace full of kernels with no hint of which PyTorch layer each one came from. This... The post Performant Profiling: Mapping CUDA Graph Kernels to Fully Qualified…",
+   "source": "PyTorch Blog",
+   "topic": "agents",
+   "published": "2026-12-16T18:50:09+00:00",
+   "related": [],
+   "id": 88
+  },
+  {
+   "title": "The 2026 Python Developer Survey Results are here!",
+   "url": "https://pyfound.blogspot.com/2026/12/the-2026-python-developer-survey.html",
+   "summary": "We are excited to share the results of the ninth official annual Python Developers Survey . This survey is done yearly as a collaborative effort between the Python Software Foundation (PSF) and JetBrains . Responses were collected January and April of 2026.…",
+   "source": "PSF Blog",
+   "topic": "community",
+   "published": "2026-12-16T16:52:32+00:00",
+   "related": [],
+   "id": 89
+  },
+  {
+   "title": "Hitting the Home Stretch: Help Us Reach the Django Software Foundation's 2026 Goal!",
+   "url": "https://www.djangoproject.com/weblog/2026/dec/16/the-home-stretch-django-fundraising/",
+   "summary": "As 2026 comes to a close, we want to share an update and say thank you. At the start of the year, we raised our fundraising goal from $300,000 to $500,000. Thanks to our sponsors and donors, we just crossed $400,000 in donations, about 80% of our goal . Our…",
+   "source": "Django Weblog",
+   "topic": "web",
+   "published": "2026-12-16T14:00:00+00:00",
+   "related": [],
+   "id": 90
+  },
+  {
+   "title": "Hugging Face Memo Series",
+   "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+   "summary": "",
+   "source": "Hugging Face",
+   "topic": "ai",
+   "published": "2026-12-16T12:20:44+00:00",
+   "related": [],
+   "id": 91
+  },
+  {
+   "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+   "url": "https://huggingface.co/blog/tokenizers-v1-release",
+   "summary": "",
+   "source": "Hugging Face",
+   "topic": "ai",
+   "published": "2026-12-16T00:00:00+00:00",
+   "related": [],
+   "id": 92
+  },
+  {
+   "title": "FastMCP @prefecthq/fastmcp-ts@1.19.1",
+   "url": "https://github.com/PrefectHQ/fastmcp/releases/tag/%40prefecthq%2Ffastmcp-ts%401.19.1",
+   "summary": "Patch Changes 8ebf135 : introspectionVerifier 's timeoutMs now bounds the response body read as well as the request, even when the body stream ignores the abort signal.",
+   "source": "FastMCP",
+   "topic": "mcp",
+   "published": "2026-12-15T21:13:15+00:00",
+   "related": [],
+   "id": 93
+  },
+  {
+   "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
+   "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
+   "summary": "Algorithms & Theory",
+   "source": "Google Research",
+   "topic": "ai",
+   "published": "2026-12-15T20:59:00+00:00",
+   "related": [],
+   "id": 94
+  },
+  {
+   "title": "Issue #765: Refactoring, PyNNDescent, Recursion, and More (2026-12-15)",
+   "url": "https://pycoders.com/issues/765",
+   "summary": "#765 – DECEMBER 15, 2026 View in Browser » Refactoring Python Applications for Simplicity Learn how Python refactoring makes your code simpler and easier to maintain, with code metrics, refactoring tools, and common anti-patterns. REAL PYTHON Python Doesn’t…",
+   "source": "PyCoder's Weekly",
+   "topic": "python",
+   "published": "2026-12-15T19:30:00+00:00",
+   "related": [],
+   "id": 95
+  },
+  {
+   "title": "FastMCP v3.4.16: Sweet Sixteen",
+   "url": "https://github.com/PrefectHQ/fastmcp/releases/tag/v3.4.16",
+   "summary": "This release ships security fixes. OpenAPI tools now reject path parameter values that contain slashes , as they already rejected dot segments; APIs that need slashes in path values, such as GitLab project paths, pass allow_path_slashes=True to from_openapi ,…",
+   "source": "FastMCP",
+   "topic": "mcp",
+   "published": "2026-12-15T17:58:48+00:00",
+   "related": [],
+   "id": 96
+  },
+  {
+   "title": "FastMCP v4.2.10: Hang Ten",
+   "url": "https://github.com/PrefectHQ/fastmcp/releases/tag/v4.2.10",
+   "summary": "This release ships security fixes, and two of them change behavior. OpenAPI tools now reject path parameter values that contain slashes, as they already rejected dot segments; APIs that need slashes in path values, such as GitLab project paths, pass…",
+   "source": "FastMCP",
+   "topic": "mcp",
+   "published": "2026-12-15T17:58:39+00:00",
+   "related": [],
+   "id": 97
+  },
+  {
+   "title": "#509 Patch some things",
+   "url": "https://pythonbytes.fm/episodes/show/509/patch-some-things",
+   "summary": "Topics covered in this episode: orjson has unpatched code-execution and JSON cache-poisoning flaws Home Assistant catch-up OpenAI and Cisco introduce Shirudo Ned Batchelder: How coverage.py is going Extras Joke Watch on YouTube Sponsored by us! Support our…",
+   "source": "Python Bytes",
+   "topic": "community",
+   "published": "2026-12-15T16:31:24+00:00",
+   "related": [],
+   "id": 98
+  },
+  {
+   "title": "CPython Releases v3.16.0a3",
+   "url": "https://github.com/python/cpython/releases/tag/v3.16.0a3",
+   "summary": "Python 3.16.0a3",
+   "source": "CPython Releases",
+   "topic": "python",
+   "published": "2026-12-15T16:16:01+00:00",
+   "related": [],
+   "id": 99
+  },
+  {
+   "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+   "summary": "",
+   "source": "Hugging Face",
+   "topic": "ai",
+   "published": "2026-12-15T15:47:52+00:00",
+   "related": [],
+   "id": 100
+  },
+  {
+   "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+   "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+   "summary": "",
+   "source": "Hugging Face",
+   "topic": "ai",
+   "published": "2026-12-15T15:13:08+00:00",
+   "related": [],
+   "id": 101
+  },
+  {
+   "title": "Python 3.16.0 alpha 3 is now available",
+   "url": "https://blog.python.org/2026/12/python-3160-alpha-3-is-now-available/",
+   "summary": "Try Python 3.16.0 alpha 3, featuring the new ?? operator for supplying a fallback when a value is None.",
+   "source": "Python Insider",
+   "topic": "python",
+   "published": "2026-12-15T00:00:00+00:00",
+   "related": [],
+   "id": 102
+  },
+  {
+   "title": "Announcing GeoPolars",
+   "url": "https://pola.rs/posts/announcing-geopolars/",
+   "summary": "GeoPolars adds geospatial support to Polars, built on the Polars plugin system. Geometries are stored as GeoArrow, carry their CRS in their type, and come with around 80 expressions, so they run on the same multithreaded, streaming and distributed engine as…",
+   "source": "Polars Blog",
+   "topic": "data",
+   "published": "2026-12-15T00:00:00+00:00",
+   "related": [],
+   "id": 103
+  },
+  {
+   "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+   "url": "https://huggingface.co/blog/diffusersjs",
+   "summary": "",
+   "source": "Hugging Face",
+   "topic": "ai",
+   "published": "2026-12-15T00:00:00+00:00",
+   "related": [],
+   "id": 104
+  },
+  {
+   "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+   "url": "https://huggingface.co/blog/phonon-small",
+   "summary": "",
+   "source": "Hugging Face",
+   "topic": "ai",
+   "published": "2026-12-15T00:00:00+00:00",
+   "related": [],
+   "id": 105
+  },
+  {
+   "title": "FastMCP @prefecthq/fastmcp-ts@1.19.0",
+   "url": "https://github.com/PrefectHQ/fastmcp/releases/tag/%40prefecthq%2Ffastmcp-ts%401.19.0",
+   "summary": "Minor Changes dfba4dd : componentFn can set title on a generated OpenAPI tool, and tools/list advertises it. 72e605a : FastMCP takes optional title , description , websiteUrl , and icons options and serves them in serverInfo , so clients and server…",
+   "source": "FastMCP",
+   "topic": "mcp",
+   "published": "2026-12-14T22:55:38+00:00",
+   "related": [],
+   "id": 106
+  },
+  {
+   "title": "BAIR at CDC 2026",
+   "url": "https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/",
+   "summary": "The 65th IEEE Conference on Decision and Control (CDC) takes place December 15–18, 2026, at the Hilton Hawaiian Village in Honolulu, Hawaiʻi, preceded by workshops on December 14. Berkeley researchers are presenting 30 papers on topics including safe…",
+   "source": "BAIR Blog",
+   "topic": "ai",
+   "published": "2026-12-14T09:00:00+00:00",
+   "related": [],
+   "id": 107
+  },
+  {
+   "title": "Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization",
+   "url": "https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/",
+   "summary": "Figure 1. A neuron-level scaling law. We study how neuron populations scale using Rosetta Neurons ( Dravid*, Gandelsman* et al., 2023 ): “universal” MLP neurons that recur across different models. We identify these neurons separately within language and…",
+   "source": "BAIR Blog",
+   "topic": "ai",
+   "published": "2026-12-14T08:00:00+00:00",
+   "related": [],
+   "id": 108
+  },
+  {
+   "title": "Stable ABI for Free-Threaded Builds",
+   "url": "https://blog.python.org/2026/12/abi3t/",
+   "summary": "",
+   "source": "Python Insider",
+   "topic": "python",
+   "published": "2026-12-14T00:00:00+00:00",
+   "related": [],
+   "id": 109
+  },
+  {
+   "title": "Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators",
+   "url": "https://bair.berkeley.edu/blog/2026/12/13/fdfo/",
+   "summary": "Epoch 0 Epoch 50 Results from before and after our human preference RL post-training. No CFG is used in either image. We set out to find a simple, grounded RL post-training method for diffusion image generators. We made a few observations about the structure…",
+   "source": "BAIR Blog",
+   "topic": "ai",
+   "published": "2026-12-13T09:00:00+00:00",
+   "related": [],
+   "id": 110
+  },
+  {
+   "title": "FastMCP v4.2.9: The Whole Nine Yards",
+   "url": "https://github.com/PrefectHQ/fastmcp/releases/tag/v4.2.9",
+   "summary": "A server started with run() on 127.0.0.1 or localhost now rejects requests whose Host or Origin names another host, with a 421 . Tunnels such as ngrok and reverse proxies that forward their public hostname are refused until you allow them: list the hostname…",
+   "source": "FastMCP",
+   "topic": "mcp",
+   "published": "2026-12-12T00:04:32+00:00",
+   "related": [],
+   "id": 111
+  },
+  {
+   "title": "Save the Dates for PyTorch Conferences in 2027",
+   "url": "https://pytorch.org/blog/save-the-dates-for-pytorch-conferences-in-2027/",
+   "summary": "Expanding our footprint, PyTorch Conference will bring the global open source AI community together across Europe, China, India, and North America in 2027 to accelerate open intelligence and explore the... The post Save the Dates for PyTorch Conferences in…",
+   "source": "PyTorch Blog",
+   "topic": "ai",
+   "published": "2026-12-11T19:27:20+00:00",
+   "related": [],
+   "id": 112
+  },
+  {
+   "title": "#572: Stario - Real-Time Hypermedia Apps in Python",
+   "url": "https://talkpython.fm/episodes/show/572/stario-real-time-hypermedia-apps-in-python",
+   "summary": "Have you ever set out to build an app and built the framework instead? Adam Bobowski wanted an AI-powered grocery list. He started with HTMX. Then Datastar. Then he wrote Stario, a Python web framework for real-time hypermedia apps. Adam is a software…",
+   "source": "Talk Python",
+   "topic": "web",
+   "published": "2026-12-11T17:39:24+00:00",
+   "related": [],
+   "id": 113
+  },
+  {
+   "title": "10 years: From a landmark paper to one million AI eye screenings",
+   "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+   "summary": "Health & Bioscience",
+   "source": "Google Research",
+   "topic": "ai",
+   "published": "2026-12-11T17:00:02+00:00",
+   "related": [],
+   "id": 114
+  },
+  {
+   "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+   "url": "https://huggingface.co/blog/training-swarms-part-2",
+   "summary": "",
+   "source": "Hugging Face",
+   "topic": "ai",
+   "published": "2026-12-11T00:00:00+00:00",
+   "related": [],
+   "id": 115
+  },
+  {
+   "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+   "url": "https://huggingface.co/blog/hf-s3ream",
+   "summary": "",
+   "source": "Hugging Face",
+   "topic": "ai",
+   "published": "2026-12-11T00:00:00+00:00",
+   "related": [],
+   "id": 116
+  },
+  {
+   "title": "2027 DSF Board Candidates",
+   "url": "https://www.djangoproject.com/weblog/2026/dec/10/2027-dsf-board-candidates/",
+   "summary": "The 2027 DSF Board election has 18 candidates standing for five open seats. Their statements, submitted as part of the 2027 DSF Board Nominations , are published on this page. We thank everyone who put their name forward. We also thank the board members whose…",
+   "source": "Django Weblog",
+   "topic": "web",
+   "published": "2026-12-10T20:06:00+00:00",
+   "related": [],
+   "id": 117
+  },
+  {
+   "title": "Voting in the 2027 DSF Board Election",
+   "url": "https://www.djangoproject.com/weblog/2026/dec/10/voting-in-the-2027-dsf-board-election/",
+   "summary": "Your voice helps shape the Django Software Foundation, and now is the time to use it. Five seats on the DSF Board are open this year, and as a member, you have a say in who fills them. This post explains how to cast your vote and introduces a change to the…",
+   "source": "Django Weblog",
+   "topic": "web",
+   "published": "2026-12-10T20:05:00+00:00",
+   "related": [],
+   "id": 118
+  },
+  {
+   "title": "Meta and NVIDIA Accelerate a Muse Spark Open Pretraining Workload 4× on Vera Rubin NVL72 with TorchTitan",
+   "url": "https://pytorch.org/blog/meta-and-nvidia-accelerate-a-muse-spark-open-pretraining-workload-4x-on-vera-rubin-nvl72-with-torchtitan/",
+   "summary": "Meta’s PyTorch team and NVIDIA sped up a workload modeled on Muse Spark Open pretraining by 4x on NVIDIA Vera Rubin NVL72 versus an initial NVIDIA GB300 NVL72 baseline, with... The post Meta and NVIDIA Accelerate a Muse Spark Open Pretraining Workload 4× on…",
+   "source": "PyTorch Blog",
+   "topic": "ai",
+   "published": "2026-12-10T16:52:32+00:00",
+   "related": [],
+   "id": 119
+  },
+  {
+   "title": "PyTorch Profiler Integration with Spyre",
+   "url": "https://pytorch.org/blog/pytorch-profiler-integration-with-spyre/",
+   "summary": "TL;DR Earlier PyTorch Profiler supported accelerator profiling by requiring accelerator backends to check in backend specific profiling code into PyTorch Kineto. With the new REGISTER_PRIVATEUSE1_PROFILER macro, any out-of-tree backend can... The post PyTorch…",
+   "source": "PyTorch Blog",
+   "topic": "ai",
+   "published": "2026-12-10T13:50:28+00:00",
+   "related": [],
+   "id": 120
+  },
+  {
+   "title": "#508 It's not theft",
+   "url": "https://pythonbytes.fm/episodes/show/508/its-not-theft",
+   "summary": "Topics covered in this episode: The PyLadiesCon Speaker Portal ty 1.0 is ready for production, with smarter inference and migration tools The Last Human Release of SQLite Extras Joke Watch on YouTube Sponsored by us! Support our work through: Our courses at…",
+   "source": "Python Bytes",
+   "topic": "community",
+   "published": "2026-12-09T19:15:28+00:00",
+   "related": [],
+   "id": 121
+  },
+  {
+   "title": "Global models, local rivers: our flood forecasting pilot with the WMO",
+   "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
+   "summary": "Climate & Sustainability",
+   "source": "Google Research",
+   "topic": "ai",
+   "published": "2026-12-08T22:34:04+00:00",
+   "related": [],
+   "id": 122
+  },
+  {
+   "title": "Issue #764: abi3t, Generating Tests With AI, and More (2026-12-08)",
+   "url": "https://pycoders.com/issues/764",
+   "summary": "#764 – DECEMBER 8, 2026 View in Browser » Python abi3t : What Is It? Learn what the abi3t and the limited C API are and what that means for Python users. RODRIGO GIRÃO SERRÃO Generating Python Tests With AI: A Suite You Can Trust Generating Python tests with…",
+   "source": "PyCoder's Weekly",
+   "topic": "python",
+   "published": "2026-12-08T19:30:00+00:00",
+   "related": [],
+   "id": 123
+  },
+  {
+   "title": "CPython Releases v3.14.11",
+   "url": "https://github.com/python/cpython/releases/tag/v3.14.11",
+   "summary": "Python 3.14.11",
+   "source": "CPython Releases",
+   "topic": "python",
+   "published": "2026-12-08T12:24:15+00:00",
+   "related": [],
+   "id": 124
+  },
+  {
+   "title": "CPython Releases v3.15.3",
+   "url": "https://github.com/python/cpython/releases/tag/v3.15.3",
+   "summary": "Python 3.15.3",
+   "source": "CPython Releases",
+   "topic": "python",
+   "published": "2026-12-08T12:07:03+00:00",
+   "related": [],
+   "id": 125
+  },
+  {
+   "title": "Python 3.15.3 and 3.14.11 are out",
+   "url": "https://blog.python.org/2026/12/python-3153-31411/",
+   "summary": "Get yer bug fixes",
+   "source": "Python Insider",
+   "topic": "python",
+   "published": "2026-12-08T00:00:00+00:00",
+   "related": [],
+   "id": 126
+  },
+  {
+   "title": "Filling the pipe: up to 4× faster cloud reads in Polars",
+   "url": "https://pola.rs/posts/fast-object-store-reads/",
+   "summary": "We have improved our I/O stack significantly over the past releases: I/O-heavy queries from object stores are now up to 4× faster on network-optimized instances and 2× on regular ones.",
+   "source": "Polars Blog",
+   "topic": "data",
+   "published": "2026-12-08T00:00:00+00:00",
+   "related": [],
+   "id": 127
+  },
+  {
+   "title": "Fantastic ML Discoveries and Where to Find Them",
+   "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
+   "summary": "Large language models now make superhuman progress in fields where progress can be verified reliably, settling open problems in mathematics and theoretical computer science. In empirical machine learning, they have made no comparable breakthrough. The gap…",
+   "source": "BAIR Blog",
+   "topic": "ai",
+   "published": "2026-12-05T09:00:00+00:00",
+   "related": [],
+   "id": 128
+  },
+  {
+   "title": "#571: Hello Python 3.15, now we can use 3.11",
+   "url": "https://talkpython.fm/episodes/show/571/hello-python-3.15-now-we-can-use-3.11",
+   "summary": "When a new Python ships, which what’s new doc do you read? For library maintainers, it’s two. Python 3.15 just landed. That pushed 3.10 out of support. So 3.11 is finally the floor. Simon Willison is back to cover both. He co-created Django and built…",
+   "source": "Talk Python",
+   "topic": "community",
+   "published": "2026-12-04T18:07:49+00:00",
+   "related": [],
+   "id": 129
+  },
+  {
+   "title": "Building the Open Intelligence Layer: Quarterly Progress Across PyTorch Foundation Projects",
+   "url": "https://pytorch.org/blog/building-the-open-intelligence-layer-quarterly-progress-across-pytorch-foundation-projects/",
+   "summary": "TL;DR Open source artificial intelligence advances most reliably when developers, researchers, and systems architects collaborate openly on shared infrastructure. Over the past year, the PyTorch Foundation has evolved into a... The post Building the Open…",
+   "source": "PyTorch Blog",
+   "topic": "ai",
+   "published": "2026-12-04T16:45:45+00:00",
+   "related": [],
+   "id": 130
+  },
+  {
+   "title": "Commitment tuning: Training reasoning models without annotated rationales",
+   "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+   "summary": "General Science",
+   "source": "Google Research",
+   "topic": "ai",
+   "published": "2026-12-04T16:05:00+00:00",
+   "related": [],
+   "id": 131
+  },
+  {
+   "title": "BAIR at NeurIPS 2026",
+   "url": "https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/",
+   "summary": "--> The Conference on Neural Information Processing Systems (NeurIPS) takes place December 6–12, 2026, in Sydney, Australia, with satellite sites in Atlanta and Paris running December 9–13. BAIR faculty, postdocs and students will be presenting research at…",
+   "source": "BAIR Blog",
+   "topic": "ai",
+   "published": "2026-12-04T09:00:00+00:00",
+   "related": [],
+   "id": 132
+  },
+  {
+   "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+   "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+   "summary": "Generative AI",
+   "source": "Google Research",
+   "topic": "ai",
+   "published": "2026-12-03T17:11:00+00:00",
+   "related": [],
+   "id": 133
+  },
+  {
+   "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
+   "url": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
+   "summary": "FrontierCS 2 is a benchmark of 48 open-ended research and development tasks in 13 areas of computer science, among them ML systems, HPC, databases, cryptography and robotics. Each task is built from a published paper: we delete the paper’s key contribution…",
+   "source": "BAIR Blog",
+   "topic": "ai",
+   "published": "2026-12-03T09:00:00+00:00",
+   "related": [],
+   "id": 134
+  },
+  {
+   "title": "GSoC 2027 with Django: Call for Mentors and Projects",
+   "url": "https://www.djangoproject.com/weblog/2026/dec/03/gsoc-2027-call-for-mentors-and-projects/",
+   "summary": "Google Summer of Code (GSoC) has benefited Django in many ways over the years. It has brought us new contributors, shipped features, and strengthened the community around the framework and its ecosystem. We're looking for mentors and projects If you'd like to…",
+   "source": "Django Weblog",
+   "topic": "web",
+   "published": "2026-12-03T06:00:00+00:00",
+   "related": [],
+   "id": 135
+  },
+  {
+   "title": "Django security releases issued: 6.1.4, 6.0.11, and 5.2.20",
+   "url": "https://www.djangoproject.com/weblog/2026/dec/02/security-releases/",
+   "summary": "In accordance with our security release policy , the Django team is issuing releases for Django 6.1.4 , Django 6.0.11 , and Django 5.2.20 . These releases address the security issues detailed below. We encourage all users of Django to upgrade as soon as…",
+   "source": "Django Weblog",
+   "topic": "security",
+   "published": "2026-12-02T13:00:00+00:00",
+   "related": [],
+   "id": 136
+  },
+  {
+   "title": "How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference",
+   "url": "https://bair.berkeley.edu/blog/2026/12/02/peel/",
+   "summary": "Many essential robotic manipulation tasks – ranging from food preparation to surgery and craftsmanship – remain stubbornly out of reach for autonomous systems. What makes these tasks so difficult? Unlike standard operations (e.g. pick-and-place) where success…",
+   "source": "BAIR Blog",
+   "topic": "ai",
+   "published": "2026-12-02T09:00:00+00:00",
+   "related": [],
+   "id": 137
+  },
+  {
+   "title": "#507 Something about security",
+   "url": "https://pythonbytes.fm/episodes/show/507/something-about-security",
+   "summary": "Topics covered in this episode: AI agents model CPython in Lean and produce 415 bug reports Amazon Athena powered by DuckDB, now available in preview Citry PSF announces a Security Roadmap Extras Joke Watch on YouTube Michael #1: AI agents model CPython in…",
+   "source": "Python Bytes",
+   "topic": "agents",
+   "published": "2026-12-02T00:03:38+00:00",
+   "related": [],
+   "id": 138
+  },
+  {
+   "title": "Announcing Polars Nanook 0.14",
+   "url": "https://pola.rs/posts/polars-nanook-0-14/",
+   "summary": "Polars Nanook 0.14 brings connected Glue and S3 Tables catalogs, serverless compute that starts in about a second and query profiling from your agent through the MCP server.",
+   "source": "Polars Blog",
+   "topic": "mcp",
+   "published": "2026-12-02T00:00:00+00:00",
+   "related": [],
+   "id": 139
+  },
+  {
+   "title": "Issue #763: K-Means Clustering, Advent of Code Prep, TypedDict, and More (2026-12-01)",
+   "url": "https://pycoders.com/issues/763",
+   "summary": "#763 – DECEMBER 1, 2026 View in Browser » K-Means Clustering in Python: A Practical Guide Learn how to perform k-means clustering in Python with scikit-learn, choose the right number of clusters, and build an end-to-end clustering pipeline. REAL PYTHON Advent…",
+   "source": "PyCoder's Weekly",
+   "topic": "python",
+   "published": "2026-12-01T19:30:00+00:00",
+   "related": [],
+   "id": 140
+  },
+  {
+   "title": "Welcome Our Executive Director",
+   "url": "https://www.djangoproject.com/weblog/2026/dec/01/welcome-our-executive-director/",
+   "summary": "We are honored to introduce Paola Ferrario as the Django Software Foundation's first Executive Director. Paola brings more than 19 years of experience in nonprofit fundraising, international economic development, and partnerships. At the DSF, she will focus…",
+   "source": "Django Weblog",
+   "topic": "web",
+   "published": "2026-12-01T14:00:00+00:00",
+   "related": [],
+   "id": 141
+  },
+  {
+   "title": "PSF Grants Program Funding Round: May 1 - September 30, 2027",
+   "url": "https://pyfound.blogspot.com/2026/12/psf-grants-program-funding-round-2027-1.html",
+   "summary": "As we announced in our last post about grants , the Python Software Foundation (PSF) is reopening the PSF Grants Program with a restructured schedule of two funding rounds per year. This post outlines eligibility, grant types, caps, schedule and more details…",
+   "source": "PSF Blog",
+   "topic": "community",
+   "published": "2026-12-01T13:57:25+00:00",
+   "related": [],
+   "id": 142
+  },
+  {
+   "title": "Python is for Everyone: Grab PyCharm Pro for 30% off!",
+   "url": "https://pyfound.blogspot.com/2026/12/python-is-for-everyone-grab-pycharm-pro.html",
+   "summary": "Today, the Python Software Foundation (PSF) is excited to share another way for you to participate in our 2026 end-of-year fundraiser AND get awesome benefits from JetBrains ! We have the opportunity to once again partner with JetBrains to deliver a special…",
+   "source": "PSF Blog",
+   "topic": "community",
+   "published": "2026-12-01T11:44:02+00:00",
+   "related": [],
+   "id": 143
+  },
+  {
+   "title": "ty 1.0",
+   "url": "https://astral.sh/blog/ty-1.0",
+   "summary": "ty, Astral's Python type checker and language server, is now stable and ready for production use.",
+   "source": "Astral",
+   "topic": "python",
+   "published": "2026-12-01T00:00:00+00:00",
+   "related": [],
+   "id": 144
+  },
+  {
+   "title": "Introducing Polars CLI",
+   "url": "https://pola.rs/posts/announcing-agentic-polars-cli/",
+   "summary": "Polars SQL as a CLI, optimized for agentic iteration",
+   "source": "Polars Blog",
+   "topic": "agents",
+   "published": "2026-12-01T00:00:00+00:00",
+   "related": [],
+   "id": 145
+  },
+  {
+   "title": "Announcing the PSF Security Roadmap for Python and PyPI",
+   "url": "https://pyfound.blogspot.com/2026/11/psf-security-roadmap-2027.html",
+   "summary": "The PSF Strategic Plan was announced in September this year , and among the top program goals for the next five years are “ Securing Python's Software Supply Chain and Distribution Infrastructure ” and to “ Responsibly Grow and Advance Critical Python…",
+   "source": "PSF Blog",
+   "topic": "security",
+   "published": "2026-11-30T20:03:07+00:00",
+   "related": [],
+   "id": 146
+  },
+  {
+   "title": "Bringing climate risk into focus with GenFocal",
+   "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/",
+   "summary": "Climate & Sustainability",
+   "source": "Google Research",
+   "topic": "ai",
+   "published": "2026-11-30T19:25:53+00:00",
+   "related": [],
+   "id": 147
+  },
+  {
+   "title": "An introduction to wheel variants for Python package maintainers",
+   "url": "https://astral.sh/blog/wheel-variants-for-maintainers",
+   "summary": "How Python package maintainers can describe wheel variants and how installers choose a compatible build.",
+   "source": "Astral",
+   "topic": "python",
+   "published": "2026-11-30T00:00:00+00:00",
+   "related": [],
+   "id": 148
+  },
+  {
+   "title": "#570: Free-Threaded Python",
+   "url": "https://talkpython.fm/episodes/show/570/free-threaded-python",
+   "summary": "NumPy already releases the GIL. So threads should already pay off for your NumPy code, right? Christopher Ariza tested that. He summed the rows of a 10,000 by 10,000 array on Python 3.14. Sequential took 360 milliseconds. A thread pool took 373, slower than…",
+   "source": "Talk Python",
+   "topic": "data",
+   "published": "2026-11-26T00:17:34+00:00",
+   "related": [],
+   "id": 149
+  },
+  {
+   "title": "Polars and NVIDIA bring the GPU engine to Polars Nanook",
+   "url": "https://pola.rs/posts/nanook-gpu-support/",
+   "summary": "Polars and NVIDIA engineers built the Polars GPU engine together. Polars Nanook now runs that engine distributed over a cluster of NVIDIA GPUs. The API stays the same: one keyword argument sends a query to the GPUs, and without it the same query runs on the…",
+   "source": "Polars Blog",
+   "topic": "data",
+   "published": "2026-11-26T00:00:00+00:00",
+   "related": [],
+   "id": 150
+  },
+  {
+   "title": "Verifiable Social Reasoning for LLM Assistants",
+   "url": "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/",
+   "summary": "Generative AI",
+   "source": "Google Research",
+   "topic": "agents",
+   "published": "2026-11-25T17:10:27+00:00",
+   "related": [],
+   "id": 151
+  },
+  {
+   "title": "#506 Raft, Rust, and release day",
+   "url": "https://pythonbytes.fm/episodes/show/506/raft-rust-and-release-day",
+   "summary": "Topics covered in this episode: De-fanging dangerous triggers in GitHub Actions across an organization RQlite - The fault-tolerant relational database built on SQLite. diskcache-oxide now supports Django Muru: an AI-assisted Rust server for Python apps from…",
+   "source": "Python Bytes",
+   "topic": "community",
+   "published": "2026-11-25T06:28:49+00:00",
+   "related": [],
+   "id": 152
+  },
+  {
+   "title": "Reopening the PSF Grants Program with Twice-Yearly Funding Rounds",
+   "url": "https://pyfound.blogspot.com/2026/11/reopening-psf-grants-program-with-twice.html",
+   "summary": "The Python Software Foundation (PSF) is excited to announce that the PSF Grants Program is reopening with a restructured schedule of two funding rounds per year. After the pause in 2025 , and the special funding round held in 2026 , the PSF is reopening the…",
+   "source": "PSF Blog",
+   "topic": "community",
+   "published": "2026-11-24T14:48:29+00:00",
+   "related": [],
+   "id": 153
+  },
+  {
+   "title": "Announcing Polars 2.2",
+   "url": "https://pola.rs/posts/polars-2-2/",
+   "summary": "Polars 2.2 brings out-of-core joins, SQL that changes tables, Iceberg table writes and maintenance from SQL, scan_database and over 100 performance improvements.",
+   "source": "Polars Blog",
+   "topic": "data",
+   "published": "2026-11-24T00:00:00+00:00",
+   "related": [],
+   "id": 154
+  },
+  {
+   "title": "Supercharging transformer residual connections",
+   "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+   "summary": "Algorithms & Theory",
+   "source": "Google Research",
+   "topic": "ai",
+   "published": "2026-11-23T17:21:12+00:00",
+   "related": [],
+   "id": 155
+  },
+  {
+   "title": "Securing Python projects from supply-chain attacks",
+   "url": "https://astral.sh/blog/securing-from-supply-chain-attacks",
+   "summary": "Practical ways to harden Python projects and GitHub Actions against supply-chain attacks using hash pins, lockfiles, and dependency cooldowns.",
+   "source": "Astral",
+   "topic": "security",
+   "published": "2026-11-23T00:00:00+00:00",
+   "related": [],
+   "id": 156
+  },
+  {
+   "title": "How Google Duplex evolved to also call businesses for you in Gemini",
+   "url": "https://research.google/blog/how-google-duplex-evolved-to-also-call-businesses-for-you-in-gemini/",
+   "summary": "Generative AI",
+   "source": "Google Research",
+   "topic": "agents",
+   "published": "2026-11-20T23:30:30+00:00",
+   "related": [],
+   "id": 157
+  },
+  {
+   "title": "DSF member of the month - Johannes Maron",
+   "url": "https://www.djangoproject.com/weblog/2026/nov/20/dsf-member-of-the-month-johannes-maron/",
+   "summary": "For November 2026, we welcome Johannes Maron as our DSF member of the month! ⭐ Johannes has long been part of the Django community. He is a frequent contributor including project such as django-hijack which has more than 1.7K stars! He is part of the Django…",
+   "source": "Django Weblog",
+   "topic": "web",
+   "published": "2026-11-20T13:00:00+00:00",
+   "related": [],
+   "id": 158
+  },
+  {
+   "title": "A game you cannot win unless you have a quantum computer",
+   "url": "https://research.google/blog/a-game-you-cannot-win-unless-you-have-a-quantum-computer/",
+   "summary": "Quantum",
+   "source": "Google Research",
+   "topic": "ai",
+   "published": "2026-11-19T20:03:00+00:00",
+   "related": [],
+   "id": 159
+  },
+  {
+   "title": "2026 Malcolm Tredinnick Memorial Prize awarded to Raffaella Suardini",
+   "url": "https://www.djangoproject.com/weblog/2026/nov/19/malcolm-prize-awarded-to-raffaella-suardini/",
+   "summary": "We are pleased to announce that the 2026 Malcolm Tredinnick Memorial Prize has been awarded to Raffaella Suardini ! Raffaella embodies the values that define the Django community: generosity, respect, thoughtfulness, and a deep commitment to supporting…",
+   "source": "Django Weblog",
+   "topic": "web",
+   "published": "2026-11-19T17:22:21+00:00",
+   "related": [],
+   "id": 160
+  },
+  {
+   "title": "De-fanging dangerous triggers in GitHub Actions across an organization",
+   "url": "https://pyfound.blogspot.com/2026/11/de-fanging-dangerous-triggers-in-github.html",
+   "summary": "Authors: Mike Fiedler, Seth Larson On December 2, 2026, GitHub will start blocking the pull_request_target trigger by default in public repositories. If that sentence means nothing to you, this post is for you. If it fills you with dread, it is also for you.…",
+   "source": "PSF Blog",
+   "topic": "community",
+   "published": "2026-11-18T17:46:23+00:00",
+   "related": [],
+   "id": 161
+  },
+  {
+   "title": "Stricter checks for uploaded distributions on PyPI",
+   "url": "https://blog.pypi.org/posts/2026-11-18-stricter-checks-for-uploaded-sdists/",
+   "summary": "Over the past few months, PyPI has added some additional checks that can reject uploaded source distributions (\"sdists\") and built distributions (\"bdists\" or \"wheels\"). These checks are part of a larger initiative to make the Python packaging ecosystem more…",
+   "source": "PyPI Blog",
+   "topic": "security",
+   "published": "2026-11-18T06:09:00+00:00",
+   "related": [],
+   "id": 162
+  },
+  {
+   "title": "Accelerating Polars + BigQuery pipelines with the polars-bigquery package",
+   "url": "https://pola.rs/posts/polars-bigquery/",
+   "summary": "Google and Polars have launched polars-bigquery, a native I/O extension built on Google Cloud's Rust libraries that loads BigQuery data into Polars 3x to 4x faster than the previous standard approaches.",
+   "source": "Polars Blog",
+   "topic": "data",
+   "published": "2026-11-18T00:00:00+00:00",
+   "related": [],
+   "id": 163
+  },
+  {
+   "title": "Distributed Polars on Ray",
+   "url": "https://pola.rs/posts/ray-actors/",
+   "summary": "Run distributed Polars queries on the Ray cluster you already operate without manual partitioning.",
+   "source": "Polars Blog",
+   "topic": "data",
+   "published": "2026-11-18T00:00:00+00:00",
+   "related": [],
+   "id": 164
+  },
+  {
+   "title": "#505 Introducing diskcache-oxide",
+   "url": "https://pythonbytes.fm/episodes/show/505/introducing-diskcache-oxide",
+   "summary": "Topics covered in this episode: tinyjobs: a SQLite job queue goes free-threaded funkycache : cache Python functions in SQLite Ghostman - a keyboard-driven terminal API client diskcache-oxide: A shared, durable disk cache Extras Joke Watch on YouTube About the…",
+   "source": "Python Bytes",
+   "topic": "community",
+   "published": "2026-11-17T22:23:26+00:00",
+   "related": [],
+   "id": 165
+  },
+  {
+   "title": "#569: Connecting Agents to Data via MCP, CLI, and More",
+   "url": "https://talkpython.fm/episodes/show/569/connecting-agents-to-data-via-mcp-cli-and-more",
+   "summary": "Should your agent call an MCP server or just run a CLI? Pamela Fox joins us to share how she thinks about connecting AI and her data. She’s taught MCP workshops from PyCon to WeAreDevelopers. And, every week, an agent combs her Gmail, Outlook, and X history…",
+   "source": "Talk Python",
+   "topic": "mcp",
+   "published": "2026-11-16T20:21:45+00:00",
+   "related": [],
+   "id": 166
+  },
+  {
+   "title": "2027 DSF Board Nominations",
+   "url": "https://www.djangoproject.com/weblog/2026/nov/15/2027-dsf-board-nominations/",
+   "summary": "The Django Software Foundation is inviting nominations for its 2027 Board of Directors. Five of the seven Board positions are open for election this year. The Board of Directors play a central role in the Foundation's work, overseeing its governance,…",
+   "source": "Django Weblog",
+   "topic": "web",
+   "published": "2026-11-16T05:33:04+00:00",
+   "related": [],
+   "id": 167
+  },
+  {
+   "title": "XTM Transifex sponsors Python’s documentation translations",
+   "url": "https://blog.python.org/2026/11/transifex-sponsors-python-docs/",
+   "summary": "XTM Transifex is supporting Python’s documentation translation teams with a year of free access to its Growth plan.",
+   "source": "Python Insider",
+   "topic": "python",
+   "published": "2026-11-16T00:00:00+00:00",
+   "related": [],
+   "id": 168
+  },
+  {
+   "title": "Python is for everyone: Join in the PSF year-end fundraiser & membership drive!",
+   "url": "https://pyfound.blogspot.com/2026/11/python-is-for-everyone-join-in-psf-year.html",
+   "summary": "The Python Software Foundation (PSF) is the charitable organization behind Python, dedicated to advancing, supporting, and protecting the Python programming language and the community that sustains it. That mission is more than words to us; it’s the community…",
+   "source": "PSF Blog",
+   "topic": "community",
+   "published": "2026-11-13T13:40:42+00:00",
+   "related": [],
+   "id": 169
+  },
+  {
+   "title": "Polars Nanook benchmarked against Databricks Photon",
+   "url": "https://pola.rs/posts/polars-nanook-vs-databricks/",
+   "summary": "In this blog post we compare Polars Nanook against the Databricks Spark with Photon engine.",
+   "source": "Polars Blog",
+   "topic": "data",
+   "published": "2026-11-12T00:00:00+00:00",
+   "related": [],
+   "id": 170
+  },
+  {
+   "title": "#504 Who turned the GIL back on?",
+   "url": "https://pythonbytes.fm/episodes/show/504/who-turned-the-gil-back-on",
+   "summary": "Topics covered in this episode: PyPI's redesigned project pages now warn when provenance changes gilguard catches the import that turns the GIL back on pip 26.3: pylock extras, and pip says plainly that untrusted wheels aren't safe All developer tools Extras…",
+   "source": "Python Bytes",
+   "topic": "community",
+   "published": "2026-11-10T19:04:44+00:00",
+   "related": [],
+   "id": 171
+  },
+  {
+   "title": "CPython Releases v3.16.0a2",
+   "url": "https://github.com/python/cpython/releases/tag/v3.16.0a2",
+   "summary": "Python 3.16.0a2",
+   "source": "CPython Releases",
+   "topic": "python",
+   "published": "2026-11-10T16:57:17+00:00",
+   "related": [],
+   "id": 172
+  },
+  {
+   "title": "Python 3.16.0 alpha 2 is now available",
+   "url": "https://blog.python.org/2026/11/python-3160-alpha-2-is-now-available/",
+   "summary": "The second developer preview of Python 3.16 is ready for testing.",
+   "source": "Python Insider",
+   "topic": "python",
+   "published": "2026-11-10T00:00:00+00:00",
+   "related": [],
+   "id": 173
+  },
+  {
+   "title": "Share your query profile",
+   "url": "https://pola.rs/posts/share-query-profile/",
+   "summary": "You can now share a query profile with anyone through a link, no account needed, so colleagues or our team can help you understand your query's performance.",
+   "source": "Polars Blog",
+   "topic": "data",
+   "published": "2026-11-10T00:00:00+00:00",
+   "related": [],
+   "id": 174
+  },
+  {
+   "title": "BAIR at CoRL 2026",
+   "url": "https://bair.berkeley.edu/blog/2026/11/09/bair-at-corl-2026/",
+   "summary": "--> The Conference on Robot Learning (CoRL) takes place November 9–12, 2026, in Austin, Texas. BAIR faculty, postdocs and students will be presenting research at various sessions, including an Early Career Keynote from Professor Negar Mehr. See below for the…",
+   "source": "BAIR Blog",
+   "topic": "ai",
+   "published": "2026-11-09T09:00:00+00:00",
+   "related": [],
+   "id": 175
+  },
+  {
+   "title": "PyPI's redesigned project pages with clearer security signals are now live",
+   "url": "https://blog.pypi.org/posts/2026-11-06-ui-updates-complete/",
+   "summary": "In July, we announced a series of planned updates to the PyPI user interface. Shaped by user research with members of the Python community , the updates aim to improve how we surface security signals and display package details. We're pleased to share that…",
+   "source": "PyPI Blog",
+   "topic": "security",
+   "published": "2026-11-06T06:09:00+00:00",
+   "related": [],
+   "id": 176
+  },
+  {
+   "title": "How the Python ecosystem responded to the eMudhra intermediate compromise",
+   "url": "https://pyfound.blogspot.com/2026/11/how-python-ecosystem-responded-to.html",
+   "summary": "The news of the eMudhra Intermediate CA compromise was published on October 20th, 2026. Responding to an incident like a Certificate Authority (CA) compromise at an ecosystem-scale is far from “routine”; the assumption that HTTPS is secure is baked into many…",
+   "source": "PSF Blog",
+   "topic": "community",
+   "published": "2026-11-05T14:05:46+00:00",
+   "related": [],
+   "id": 177
+  },
+  {
+   "title": "Polars Cloud becomes Polars Nanook",
+   "url": "https://pola.rs/posts/polars-cloud-becomes-polars-nanook/",
+   "summary": "Polars Cloud becomes Polars Nanook as the platform matures beyond cloud managed compute to a full data platform for both cloud and on-premises (airgapped) environments.",
+   "source": "Polars Blog",
+   "topic": "data",
+   "published": "2026-11-05T00:00:00+00:00",
+   "related": [],
+   "id": 178
+  },
+  {
+   "title": "Joshua Mcshannon Joins the PSF as Infrastructure Engineer",
+   "url": "https://pyfound.blogspot.com/2026/11/joshua-mcshannon-joins-psf-as.html",
+   "summary": "The Python Software Foundation (PSF) is excited to announce our newest staff member and Infrastructure Engineer, Joshua Mcshannon , reporting to Director of Engineering Jacob Coffee. Joshua brings over 16 years of technical expertise from various backgrounds…",
+   "source": "PSF Blog",
+   "topic": "community",
+   "published": "2026-11-04T13:59:48+00:00",
+   "related": [],
+   "id": 179
+  },
+  {
+   "title": "#568: Cloudflare Python Workers",
+   "url": "https://talkpython.fm/episodes/show/568/cloudflare-python-workers",
+   "summary": "Where does your Python code actually run? A server in Virginia? A container in Frankfurt? Pyodide put Python into the browser. Cloudflare put the browser into the server. Combine the two and you get Python Workers, now generally available. My guests are Hood…",
+   "source": "Talk Python",
+   "topic": "community",
+   "published": "2026-11-03T20:33:06+00:00",
+   "related": [],
+   "id": 180
+  },
+  {
+   "title": "Announcing new Security Developer at the PSF",
+   "url": "https://pyfound.blogspot.com/2026/10/announcing-new-security-developer-2026.html",
+   "summary": "We’re excited to announce that Brett Smith is joining the Python Software Foundation as a Security Developer. Brett will be working closely with Seth Larson, Security Developer in Residence, and Mike Fiedler, PyPI Safety and Security Engineer, on the PSF’s…",
+   "source": "PSF Blog",
+   "topic": "community",
+   "published": "2026-11-03T13:29:30+00:00",
+   "related": [],
+   "id": 181
+  },
+  {
+   "title": "#503 It’s not 85% HTML",
+   "url": "https://pythonbytes.fm/episodes/show/503/it-s-not-85-html",
+   "summary": "Topics covered in this episode: Your GitHub language bar is lying (how to fix it) Python Typing Survey 2026: developers mix type checkers, and AI is writing the hints Flask Vibe - Build Apps You Can Understand Python on my wrist: MicroPython on a PineTime…",
+   "source": "Python Bytes",
+   "topic": "web",
+   "published": "2026-11-03T03:41:57+00:00",
+   "related": [],
+   "id": 182
+  },
+  {
+   "title": "CodeJo. Code in your browser, right now. Powered by Pyodide!",
+   "url": "https://blog.pyodide.org/posts/codejo/",
+   "summary": "CodeJo (rhymes with “dojo”) is a browser-based old-school programming environment mostly aimed at people who are learning to code, but it could also be of interest to more experienced programmers who want to do some coding without needing to do a lot of…",
+   "source": "Pyodide Blog",
+   "topic": "web",
+   "published": "2026-11-03T00:00:00+00:00",
+   "related": [],
+   "id": 183
+  },
+  {
+   "title": "Announcing PSF Community Service Award Recipients!",
+   "url": "https://pyfound.blogspot.com/2026/10/announcing-psf-community-service-award.html",
+   "summary": "The PSF Community Service Awards (CSAs) are a formal way for the PSF Board of Directors to offer recognition of work which, in its opinion, significantly improves the Foundation's fulfillment of its mission to build a vibrant, welcoming, global Python…",
+   "source": "PSF Blog",
+   "topic": "community",
+   "published": "2026-10-29T13:46:04+00:00",
+   "related": [],
+   "id": 184
+  },
+  {
+   "title": "#567: Personal AI Agents for Pythonistas",
+   "url": "https://talkpython.fm/episodes/show/567/personal-ai-agents-for-pythonistas",
+   "summary": "The most popular Python project you've probably never heard of has 252,000 GitHub stars and merged over 1,800 pull requests in a single week. It's Hermes, a self-hosted AI agent you program just by talking to it. And it never clocks out. It runs 24/7 on a box…",
+   "source": "Talk Python",
+   "topic": "agents",
+   "published": "2026-10-27T22:27:47+00:00",
+   "related": [],
+   "id": 185
+  },
+  {
+   "title": "#502 Introducing chameleon-rs",
+   "url": "https://pythonbytes.fm/episodes/show/502/introducing-chameleon-rs",
+   "summary": "Topics covered in this episode: PHP wasn’t the only problem last week chameleon-rs Bringing uv and ty together Stlite runs Streamlit apps entirely in the browser Extras Joke Watch on YouTube About the show Connect with the hosts Michael: Mastodon / BlueSky /…",
+   "source": "Python Bytes",
+   "topic": "community",
+   "published": "2026-10-27T17:39:05+00:00",
+   "related": [],
+   "id": 186
+  },
+  {
+   "title": "tar-codec: a fast and secure tar parser for the Rust ecosystem",
+   "url": "https://astral.sh/blog/tar-codec",
+   "summary": "We're releasing tar-codec, a new tar encoding/decoding library for Rust. tar-codec is already the default in uv, and improves uv's tar handling performance by over 2x while also improving our posture against archive differentials.",
+   "source": "Astral",
+   "topic": "python",
+   "published": "2026-10-27T00:00:00+00:00",
+   "related": [],
+   "id": 187
+  },
+  {
+   "title": "Announcing Polars 2.1",
+   "url": "https://pola.rs/posts/polars-2-1-changelog/",
+   "summary": "Polars 2.1 brings out-of-core group-by's, recursive SQL, attached Iceberg catalogs, encrypted Parquet and close to 90 performance improvements.",
+   "source": "Polars Blog",
+   "topic": "data",
+   "published": "2026-10-27T00:00:00+00:00",
+   "related": [],
+   "id": 188
+  },
+  {
+   "title": "Higher limits for organization projects",
+   "url": "https://blog.pypi.org/posts/2026-10-26-higher-limits-for-organization-projects/",
+   "summary": "Projects owned by a PyPI organization now get higher limits by default: Personal projects Organization projects Largest file you can upload 100 MB 200 MB Total size of a project 10 GB 20 GB There's nothing to turn on. Every project owned by either a company…",
+   "source": "PyPI Blog",
+   "topic": "security",
+   "published": "2026-10-26T06:09:00+00:00",
+   "related": [],
+   "id": 189
+  },
+  {
+   "title": "Python 3.15.2, 3.14.10, 3.13.18, 3.12.16 and 3.11.18 are out",
+   "url": "https://blog.python.org/2026/10/python-3152-31410-31318-31216-31118/",
+   "summary": "Five expedited security releases to distrust the compromised eMudhra intermediate CA keys.",
+   "source": "Python Insider",
+   "topic": "security",
+   "published": "2026-10-26T00:00:00+00:00",
+   "related": [],
+   "id": 190
+  },
+  {
+   "title": "CPython Releases v3.11.18",
+   "url": "https://github.com/python/cpython/releases/tag/v3.11.18",
+   "summary": "Python 3.11.18",
+   "source": "CPython Releases",
+   "topic": "python",
+   "published": "2026-10-25T19:41:29+00:00",
+   "related": [],
+   "id": 191
+  },
+  {
+   "title": "CPython Releases v3.13.18",
+   "url": "https://github.com/python/cpython/releases/tag/v3.13.18",
+   "summary": "Python 3.13.18",
+   "source": "CPython Releases",
+   "topic": "python",
+   "published": "2026-10-25T18:31:23+00:00",
+   "related": [],
+   "id": 192
+  },
+  {
+   "title": "CPython Releases v3.12.16",
+   "url": "https://github.com/python/cpython/releases/tag/v3.12.16",
+   "summary": "Python 3.12.16",
+   "source": "CPython Releases",
+   "topic": "python",
+   "published": "2026-10-25T18:26:09+00:00",
+   "related": [],
+   "id": 193
+  },
+  {
+   "title": "CPython Releases v3.14.10",
+   "url": "https://github.com/python/cpython/releases/tag/v3.14.10",
+   "summary": "Python 3.14.10",
+   "source": "CPython Releases",
+   "topic": "python",
+   "published": "2026-10-25T17:12:01+00:00",
+   "related": [],
+   "id": 194
+  },
+  {
+   "title": "CPython Releases v3.15.2",
+   "url": "https://github.com/python/cpython/releases/tag/v3.15.2",
+   "summary": "Python 3.15.2",
+   "source": "CPython Releases",
+   "topic": "python",
+   "published": "2026-10-25T16:57:52+00:00",
+   "related": [],
+   "id": 195
+  },
+  {
+   "title": "PyPI now limits versions to 128 characters",
+   "url": "https://blog.pypi.org/posts/2026-10-23-version-length-limit/",
+   "summary": "PyPI now rejects new uploads whose version is longer than 128 characters . This affects almost no one: across the roughly 9.9 million releases on PyPI, only 2 have a version that long. Releases that are already on PyPI stay exactly as they are, and installing…",
+   "source": "PyPI Blog",
+   "topic": "security",
+   "published": "2026-10-23T06:09:00+00:00",
+   "related": [],
+   "id": 196
+  },
+  {
+   "title": "Mark Your Calendars! PSF Board Office Hours for the Year Ahead",
+   "url": "https://pyfound.blogspot.com/2026/10/mark-your-calendars-psf-board-office.html",
+   "summary": "Greetings, Pythonistas- thank you so much for supporting the work of the PSF and the Python community! The newest PSF Board has decided to continue investing in connecting with the global Python community by running the PSF Board Office Hour sessions on the…",
+   "source": "PSF Blog",
+   "topic": "community",
+   "published": "2026-10-22T12:02:44+00:00",
+   "related": [],
+   "id": 197
+  },
+  {
+   "title": "CPython Releases v3.15.1",
+   "url": "https://github.com/python/cpython/releases/tag/v3.15.1",
+   "summary": "Python 3.15.1",
+   "source": "CPython Releases",
+   "topic": "python",
+   "published": "2026-10-21T05:55:12+00:00",
+   "related": [],
+   "id": 198
+  },
+  {
+   "title": "Python 3.15.1, 3.14.9 and 3.13.17 are out",
+   "url": "https://blog.python.org/2026/10/python-3151-3149-31317/",
+   "summary": "Three certified security releases for 3.15, 3.14 and 3.13.",
+   "source": "Python Insider",
+   "topic": "security",
+   "published": "2026-10-21T00:00:00+00:00",
+   "related": [],
+   "id": 199
+  },
+  {
+   "title": "#501 A Nod to Sir-Mix-Alot",
+   "url": "https://pythonbytes.fm/episodes/show/501/a-nod-to-sir-mix-alot",
+   "summary": "Topics covered in this episode: Nod: pause your Python program and open a notebook at any line Polars 2.0 ships: streaming engine by default, spill-to-disk, and a row-order gotcha django-cachalot caches your ORM queries and invalidates them for you Towards…",
+   "source": "Python Bytes",
+   "topic": "web",
+   "published": "2026-10-20T19:18:21+00:00",
+   "related": [],
+   "id": 200
+  },
+  {
+   "title": "Wikis: Relaunched!",
+   "url": "https://pyfound.blogspot.com/2026/10/wikis-relaunched.html",
+   "summary": "In February 2026, the Python Software Foundation (PSF) made the PSF, Python, and Jython wikis read-only due to excessive automated traffic and security concerns on outdated infrastructure. This sudden change was disruptive to the many community members who…",
+   "source": "PSF Blog",
+   "topic": "community",
+   "published": "2026-10-20T16:29:17+00:00",
+   "related": [],
+   "id": 201
+  },
+  {
+   "title": "Announcing Python Software Foundation Fellow Members for Q3 2026! 🎉",
+   "url": "https://pyfound.blogspot.com/2026/10/announcing-python-software-foundation.html",
+   "summary": "The PSF is pleased to announce its third batch of PSF Fellows for 2026 . Let us welcome the new PSF Fellows for Q3 ! The following people continue to do amazing things for the Python community: Aldo Caneo LinkedIn , GitHub Donghee Na LinkedIn , GitHub Paul…",
+   "source": "PSF Blog",
+   "topic": "community",
+   "published": "2026-10-19T13:14:24+00:00",
+   "related": [],
+   "id": 202
+  },
+  {
+   "title": "Pytml: Python in Your HTML with a Single Script Tag",
+   "url": "https://blog.pyodide.org/posts/pytml/",
+   "summary": "Writing interactive HTML pages with Python, powered by Pyodide.",
+   "source": "Pyodide Blog",
+   "topic": "web",
+   "published": "2026-10-19T00:00:00+00:00",
+   "related": [],
+   "id": 203
+  },
+  {
+   "title": "#566: State of the art in Python 2026",
+   "url": "https://talkpython.fm/episodes/show/566/state-of-the-art-in-python-2026",
+   "summary": "Which of your Python tools would you still pick if you started fresh today? For a long time, the answer was easy. The stack felt settled. AI has reopened almost every one of those choices. Some tools got faster. Others got replaced outright. On this episode,…",
+   "source": "Talk Python",
+   "topic": "community",
+   "published": "2026-10-17T11:36:21+00:00",
+   "related": [],
+   "id": 204
+  },
+  {
+   "title": "Checking email reputation, and allowing Outlook again",
+   "url": "https://blog.pypi.org/posts/2026-10-16-email-reputation-and-outlook/",
+   "summary": "PyPI improves on checks for the reputation of an email address when used to register an account or add to an existing account, and rejects addresses identified as disposable. With the new check in place, outlook.com and hotmail.com addresses can once again be…",
+   "source": "PyPI Blog",
+   "topic": "security",
+   "published": "2026-10-16T06:09:00+00:00",
+   "related": [],
+   "id": 205
+  },
+  {
+   "title": "Polars 2.0 on NVIDIA Vera CPU",
+   "url": "https://pola.rs/posts/nvidia-vera-benchmark/",
+   "summary": "We reran the Polars 2.0 SQL benchmark on an NVIDIA Vera CPU, a dual-socket ARM machine with 176 cores, and on a 192-core Intel Xeon 6. Polars, DuckDB and DataFusion ran TPC-H and TPC-DS derived queries at SF100 and SF1000, with all threads and with a single…",
+   "source": "Polars Blog",
+   "topic": "data",
+   "published": "2026-10-15T00:00:00+00:00",
+   "related": [],
+   "id": 206
+  },
+  {
+   "title": "#500 Episode 500!",
+   "url": "https://pythonbytes.fm/episodes/show/500/episode-500",
+   "summary": "Topics covered in this episode: A quick chat with Brian looking back Extras Joke Watch on YouTube About the show Brian #1: A quick chat with Brian looking back Nick #2 : Jev and the Case for Boring ML Vincent Warmerdam from marimo benchmarked Jev, a new…",
+   "source": "Python Bytes",
+   "topic": "community",
+   "published": "2026-10-14T07:30:14+00:00",
+   "related": [],
+   "id": 207
+  },
+  {
+   "title": "PyPI's developer documentation has moved to dev.pypi.org",
+   "url": "https://blog.pypi.org/posts/2026-10-14-dev-docs-move-to-dev-pypi-org/",
+   "summary": "The developer documentation for Warehouse , the codebase that powers PyPI, has moved from warehouse.pypa.io to dev.pypi.org . Existing links to warehouse.pypa.io will keep working: every page now redirects to the same page on dev.pypi.org . Why the move?…",
+   "source": "PyPI Blog",
+   "topic": "security",
+   "published": "2026-10-14T06:09:00+00:00",
+   "related": [],
+   "id": 208
+  },
+  {
+   "title": "Python 3.16.0 alpha 1 is now available",
+   "url": "https://blog.python.org/2026/10/python-3160-alpha-1-is-now-available/",
+   "summary": "The first developer preview of Python 3.16 is ready for testing.",
+   "source": "Python Insider",
+   "topic": "python",
+   "published": "2026-10-13T00:00:00+00:00",
+   "related": [],
+   "id": 209
+  },
+  {
+   "title": "Bringing uv and ty together",
+   "url": "https://astral.sh/blog/uv-ty-integration",
+   "summary": "Experimental uv-ty integration enables first-class support for Python scripts on the CLI and in the editor, and a unified uv check command.",
+   "source": "Astral",
+   "topic": "python",
+   "published": "2026-10-13T00:00:00+00:00",
+   "related": [],
+   "id": 210
+  },
+  {
+   "title": "Python 3.15.0 (final) is here!",
+   "url": "https://blog.python.org/2026/10/python-3150-final-is-here/",
+   "summary": "Lazy imports, frozendict, Tachyon profiler, abi3t, extra colour, and much more!",
+   "source": "Python Insider",
+   "topic": "python",
+   "published": "2026-10-09T00:00:00+00:00",
+   "related": [],
+   "id": 211
+  },
+  {
+   "title": "Python 3.15",
+   "url": "https://astral.sh/blog/python-3.15",
+   "summary": "Python 3.15 is out today along with updates for Ruff, uv, and ty.",
+   "source": "Astral",
+   "topic": "python",
+   "published": "2026-10-09T00:00:00+00:00",
+   "related": [],
+   "id": 212
+  },
+  {
+   "title": "#499 So many questions??",
+   "url": "https://pythonbytes.fm/episodes/show/499/so-many-questions",
+   "summary": "Topics covered in this episode: PEP 824 brings ?? and ??= to Python for None handling Python 3.15 gets a surprise RC3, and Python 3.10 reaches end of life asyncio.shield Pyxel: the retro game engine for Python Extras Joke Watch on YouTube About the show…",
+   "source": "Python Bytes",
+   "topic": "community",
+   "published": "2026-10-06T23:16:32+00:00",
+   "related": [],
+   "id": 213
+  },
+  {
+   "title": "Release of Polars 2.0",
+   "url": "https://pola.rs/posts/release-polars-2/",
+   "summary": "The release Python Polars 2.0, bringing the streaming engine, out-of-core and first class blazingly fast SQL support",
+   "source": "Polars Blog",
+   "topic": "data",
+   "published": "2026-10-06T00:00:00+00:00",
+   "related": [],
+   "id": 214
+  },
+  {
+   "title": "MCP Python SDK v2.3.0",
+   "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.3.0",
+   "summary": "pip install -U mcp . Docs: https://py.sdk.modelcontextprotocol.io/ Mostly fixes, plus three new options. A few things behave differently, so skim these first: Behaviour changes httpx2>=2.10.0 is now required ( #3600 ) It was >=2.5.0 . The new…",
+   "source": "MCP Python SDK",
+   "topic": "mcp",
+   "published": "2026-10-02T22:02:27+00:00",
+   "related": [],
+   "id": 215
+  },
+  {
+   "title": "#565: Tachyon, Python 3.15's Built-in Sampling Profiler",
+   "url": "https://talkpython.fm/episodes/show/565/tachyon-python-3.15s-built-in-sampling-profiler",
+   "summary": "Do you know what's actually slow in your Python app? Or are you guessing? Until now, profiling Python meant a tracing profiler that made your code 2 to 3 times slower. Or a third-party tool that broke with every new release. Python 3.15 fixes that. It ships…",
+   "source": "Talk Python",
+   "topic": "community",
+   "published": "2026-10-02T00:09:20+00:00",
+   "related": [],
+   "id": 216
+  },
+  {
+   "title": "Python 3.15.0 candidate 3 is here!",
+   "url": "https://blog.python.org/2026/10/python-3150-rc3/",
+   "summary": "Following tradition, a surprise rc3!",
+   "source": "Python Insider",
+   "topic": "python",
+   "published": "2026-10-02T00:00:00+00:00",
+   "related": [],
+   "id": 217
+  },
+  {
+   "title": "Python 3.10.22, 3.11.17, 3.12.15, 3.13.16 and 3.14.8 are now available!",
+   "url": "https://blog.python.org/2026/10/python-31022-31117/",
+   "summary": "Security updates across Python 3.10–3.14, the final maintenance release of 3.13, and a farewell to Python 3.10.",
+   "source": "Python Insider",
+   "topic": "python",
+   "published": "2026-10-01T00:00:00+00:00",
+   "related": [],
+   "id": 218
+  },
+  {
+   "title": "Python Language Summit 2026 blog posts are now available",
+   "url": "https://pyfound.blogspot.com/2026/09/python-language-summit-2026.html",
+   "summary": "On July 14th, 2026, 47 Python core developers and special guests sat down at the Python Language Summit , this year held in Kraków, Poland at EuroPython 2026, to discuss many topics about the future of the Python programming language, including…",
+   "source": "PSF Blog",
+   "topic": "community",
+   "published": "2026-09-30T13:22:49+00:00",
+   "related": [],
+   "id": 219
+  },
+  {
+   "title": "Python Language Summit 2026",
+   "url": "https://blog.python.org/2026/09/language-summit-2026/",
+   "summary": "The 2026 Python Language Summit was hosted in Kraków, Poland as part of EuroPython 2026. There were 15 talks covering free-threading, Rust, garbage collection, type annotations, and more.",
+   "source": "Python Insider",
+   "topic": "python",
+   "published": "2026-09-30T12:00:11+00:00",
+   "related": [],
+   "id": 220
+  },
+  {
+   "title": "Lightning Talks (Python Language Summit 2026)",
+   "url": "https://blog.python.org/2026/09/language-summit-2026-lightning-talks/",
+   "summary": "Lightning talks on a one-time ABI break, safer interruptions, EktuPy (Scratch but Python), an AGENTS.md file for CPython, and a call to read PEP 836.",
+   "source": "Python Insider",
+   "topic": "agents",
+   "published": "2026-09-30T12:00:10+00:00",
+   "related": [],
+   "id": 221
+  },
+  {
+   "title": "PEP 827: Type Manipulation (Python Language Summit 2026)",
+   "url": "https://blog.python.org/2026/09/language-summit-2026-pep-827-type-manipulation/",
+   "summary": "Michael J. Sullivan presents PEP 827 and discusses a key design decision: how to store type annotations?",
+   "source": "Python Insider",
+   "topic": "python",
+   "published": "2026-09-30T12:00:09+00:00",
+   "related": [],
+   "id": 222
+  },
+  {
+   "title": "Free-Threaded Python Post-Era (Python Language Summit 2026)",
+   "url": "https://blog.python.org/2026/09/language-summit-2026-free-threading-post-era/",
+   "summary": "Tobias Wrigstad, Fridtjof Stoldt, and Donghee Na propose a safe and performant, high-level concurrency model for free-threaded Python",
+   "source": "Python Insider",
+   "topic": "python",
+   "published": "2026-09-30T12:00:08+00:00",
+   "related": [],
+   "id": 223
+  },
+  {
+   "title": "#498 A Tiny Episode",
+   "url": "https://pythonbytes.fm/episodes/show/498/a-tiny-episode",
+   "summary": "Topics covered in this episode: MemTensor / MemoryOS PyPI package hijacked via a malicious build backend TinyMongo Jev: what to know One innocent dict read makes attribute access permanently slower Extras Joke See the full show notes for this episode on the…",
+   "source": "Python Bytes",
+   "topic": "community",
+   "published": "2026-09-29T18:08:45+00:00",
+   "related": [],
+   "id": 224
+  },
+  {
+   "title": "#497 Faster than light profiling",
+   "url": "https://pythonbytes.fm/episodes/show/497/faster-than-light-profiling",
+   "summary": "Topics covered in this episode: Tachyon: A sampling profiler ships in Python 3.15's stdlib Python Workers are now generally available on Cloudflare Flet 1.0 - build cross-platform apps in Python marimo-book: Build static books from marimo notebooks Extras…",
+   "source": "Python Bytes",
+   "topic": "community",
+   "published": "2026-09-23T03:45:07+00:00",
+   "related": [],
+   "id": 225
+  },
+  {
+   "title": "#564: EVE Online Departs for Python 3",
+   "url": "https://talkpython.fm/episodes/show/564/eve-online-departs-for-python-3",
+   "summary": "Every ship in EVE Online eventually undocks and leaves the station. This time, it's the whole game. EVE has run on Python 2 since it launched in 2003, all 2.4 million lines of it, on a custom Stackless interpreter that stopped at 3.8 and was archived last…",
+   "source": "Talk Python",
+   "topic": "community",
+   "published": "2026-09-22T18:24:30+00:00",
+   "related": [],
+   "id": 226
+  },
+  {
+   "title": "Profile your Polars queries",
+   "url": "https://pola.rs/posts/profile-local-queries/",
+   "summary": "You can now query profile your locally running queries live & historically in our platform.",
+   "source": "Polars Blog",
+   "topic": "data",
+   "published": "2026-09-17T00:00:00+00:00",
+   "related": [],
+   "id": 227
+  },
+  {
+   "title": "#563: Getting Started with Rust as Python Devs",
+   "url": "https://talkpython.fm/episodes/show/563/getting-started-with-rust-as-python-devs",
+   "summary": "Lint the entire CPython code base from scratch. It takes 0.3 seconds. Three blinks of an eye. That is ruff, and it is written in Rust. So are Pydantic, Polars, uv, and Granian. Rust shows up in Python three ways: tools that happen to be Rust, libraries Python…",
+   "source": "Talk Python",
+   "topic": "data",
+   "published": "2026-09-16T16:07:43+00:00",
+   "related": [],
+   "id": 228
+  },
+  {
+   "title": "#496 A lake house in Seattle",
+   "url": "https://pythonbytes.fm/episodes/show/496/a-lake-house-in-seattle",
+   "summary": "Topics covered in this episode: Pandas Should Go Extinct Pydantic-pint puts real-world units in your Pydantic models How Libraries Run Rust Inside Python (With PyO3) AWS acquires DuckLabs Extras Joke See the full show notes for this episode on the website at…",
+   "source": "Python Bytes",
+   "topic": "data",
+   "published": "2026-09-15T15:24:57+00:00",
+   "related": [],
+   "id": 229
+  },
+  {
+   "title": "#562: DuckLake: The Lakehouse That's Just SQL and Parquet",
+   "url": "https://talkpython.fm/episodes/show/562/ducklake-the-lakehouse-thats-just-sql-and-parquet",
+   "summary": "How many files does your query read before it reads any data? On some data lakes, you go through JSON and metadata files first, just to learn which Parquet files matter. DuckLake asks one SQL question instead. The metadata lives in a real database. The data…",
+   "source": "Talk Python",
+   "topic": "community",
+   "published": "2026-09-10T14:59:40+00:00",
+   "related": [],
+   "id": 230
+  },
+  {
+   "title": "#495 Banned",
+   "url": "https://pythonbytes.fm/episodes/show/495/banned",
+   "summary": "Topics covered in this episode: EuroPython 2026 videos are online The State of Django 2026: Boring is so back htmx 4.0.0 has been released 🐍 Functionally Zen Extras Joke See the full show notes for this episode on the website at pythonbytes.fm/495",
+   "source": "Python Bytes",
+   "topic": "web",
+   "published": "2026-09-08T18:48:19+00:00",
+   "related": [],
+   "id": 231
+  },
+  {
+   "title": "Incident Report: File Hosting Errors",
+   "url": "https://blog.pypi.org/posts/2026-09-08-file-hosting-errors/",
+   "summary": "Executive summary For about two weeks in August 2026, some PyPI users hit intermittent 502 and 503 errors downloading files from files.pythonhosted.org , triggering failures during installation from PyPI. Thanks to our users filing reports in the support…",
+   "source": "PyPI Blog",
+   "topic": "security",
+   "published": "2026-09-08T06:09:00+00:00",
+   "related": [],
+   "id": 232
+  },
+  {
+   "title": "MCP Python SDK v2.2.0",
+   "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.2.0",
+   "summary": "pip install -U mcp . Docs: https://py.sdk.modelcontextprotocol.io/ A few defaults changed in this release. If you run a server or client on 2.x, skim these first: Behaviour changes HTTP client redirects are only followed within the endpoint's origin ( #3397 )…",
+   "source": "MCP Python SDK",
+   "topic": "mcp",
+   "published": "2026-09-07T15:53:57+00:00",
+   "related": [],
+   "id": 233
+  },
+  {
+   "title": "MCP Python SDK v1.30.0",
+   "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v1.30.0",
+   "summary": "Maintenance release of the 1.x line. 2.x is the current line; 1.x docs are at https://py.sdk.modelcontextprotocol.io/v1/ . A few defaults changed in this release. If you run a server or client on 1.x, skim these first: Behaviour changes HTTP client redirects…",
+   "source": "MCP Python SDK",
+   "topic": "mcp",
+   "published": "2026-09-07T14:03:59+00:00",
+   "related": [],
+   "id": 234
+  },
+  {
+   "title": "#561: TonIO, a Multi-threaded Async Runtime for Python",
+   "url": "https://talkpython.fm/episodes/show/561/tonio-a-multi-threaded-async-runtime-for-python",
+   "summary": "How many cores does your machine have, 10, 18? Your async Python code uses just one of them. That isn't a bug in asyncio. That's the design, and optimizing event loops to be faster by 20% doesn't change it. So Giovanni Barillari started over. Joe is the…",
+   "source": "Talk Python",
+   "topic": "community",
+   "published": "2026-09-04T07:33:34+00:00",
+   "related": [],
+   "id": 235
+  },
+  {
+   "title": "Our endorsements for Python’s first Packaging Council",
+   "url": "https://astral.sh/blog/python-packaging-council",
+   "summary": "Astral is proud to endorse William Woodruff, Pradyun Gedam, Ralf Gommers, and Donald Stufft for the inaugural Python Packaging Council.",
+   "source": "Astral",
+   "topic": "python",
+   "published": "2026-09-04T00:00:00+00:00",
+   "related": [],
+   "id": 236
+  },
+  {
+   "title": "Metadata requests no longer tracked in PyPI download counts",
+   "url": "https://blog.pypi.org/posts/2026-08-31-download-counts/",
+   "summary": "On 2026-08-24 I shipped a change to the configuration that emits PyPI's download logs so that only requests for actual distribution artifacts are counted. A request has to end in .whl , .tar.gz , or .zip to produce a download record. The counts are more…",
+   "source": "PyPI Blog",
+   "topic": "security",
+   "published": "2026-08-31T06:09:00+00:00",
+   "related": [],
+   "id": 237
+  },
+  {
+   "title": "#560: Building a Research OS: From Django to 30,000 Samples",
+   "url": "https://talkpython.fm/episodes/show/560/building-a-research-os-from-django-to-30-000-samples",
+   "summary": "In 2020, a gastroenterologist in Glasgow did the math on his new research study and came up with 30,000 samples, arriving over two years from three cities and a dozen hospitals. He asked around about how researchers keep track of that. The answer was…",
+   "source": "Talk Python",
+   "topic": "web",
+   "published": "2026-08-26T20:04:24+00:00",
+   "related": [],
+   "id": 238
+  },
+  {
+   "title": "MCP Python SDK v2.0.1",
+   "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.0.1",
+   "summary": "One off backport of the FastMCP import warning for 2.0.x , this is due to a lot of people running into this error and making issues on other repos about it. Ideally either pin mcp<2 or upgrade to 2. What's Changed [v2.0.x] Point imports of mcp.server.fastmcp…",
+   "source": "MCP Python SDK",
+   "topic": "mcp",
+   "published": "2026-08-26T10:42:44+00:00",
+   "related": [],
+   "id": 239
+  },
+  {
+   "title": "MCP Python SDK v2.1.1",
+   "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.1.1",
+   "summary": "What's Changed Point imports of mcp.server.fastmcp at the migration guide by @maxisbey in #3388 Full Changelog : v2.1.0...v2.1.1",
+   "source": "MCP Python SDK",
+   "topic": "mcp",
+   "published": "2026-08-25T15:58:21+00:00",
+   "related": [],
+   "id": 240
+  },
+  {
+   "title": "MCP Python SDK v2.1.0",
+   "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.1.0",
+   "summary": "Highlights Client accepts StdioServerParameters directly: Client(StdioServerParameters(command=\"uv\", args=[\"run\", \"server.py\"])) ( #3321 ). Prompt messages accept Image and Audio , prompt functions may return bare content blocks, and Message / UserMessage /…",
+   "source": "MCP Python SDK",
+   "topic": "mcp",
+   "published": "2026-08-24T19:00:24+00:00",
+   "related": [],
+   "id": 241
+  },
+  {
+   "title": "MCP Python SDK v1.29.1",
+   "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v1.29.1",
+   "summary": "What's Changed [v1.x] Complete the FastMCP Settings model at import time by @maxisbey in #3352 [v1.x] Apply the request body limit to the SSE and OAuth endpoints by @maxisbey in #3344 [v1.x] Give recursive tool return types an object-rooted output schema by…",
+   "source": "MCP Python SDK",
+   "topic": "mcp",
+   "published": "2026-08-24T18:24:41+00:00",
+   "related": [],
+   "id": 242
+  },
+  {
+   "title": "#559: 12 Things You Should (and Shouldn't) Do in AWS",
+   "url": "https://talkpython.fm/episodes/show/559/12-things-you-should-and-shouldnt-do-in-aws",
+   "summary": "Your site is down. It's 3am. Is it a bug, a bill, or a breach? You can't tell yet, and everyone is watching you find out. Matt Lea has spent fifteen years being the person companies call when an outage is costing them real money per hour, and his whole…",
+   "source": "Talk Python",
+   "topic": "community",
+   "published": "2026-08-19T18:57:47+00:00",
+   "related": [],
+   "id": 243
+  },
+  {
+   "title": "How AWS Powers PyPI and the PSF",
+   "url": "https://blog.pypi.org/posts/2026-08-14-how-aws-powers-pypi-and-the-psf/",
+   "summary": "Working on infrastructure at the Python Software Foundation (PSF) as the Director of Engineering is a broad job with many hats. Python turns up everywhere. It's in healthcare systems and government agencies, in research labs and classrooms, in one-person side…",
+   "source": "PyPI Blog",
+   "topic": "security",
+   "published": "2026-08-14T06:09:00+00:00",
+   "related": [],
+   "id": 244
+  },
+  {
+   "title": "The HTML representation of the index API is now frozen",
+   "url": "https://blog.pypi.org/posts/2026-08-11-html-index-is-frozen/",
+   "summary": "PyPI has adopted PEP 833 , which \"freezes\" the HTML representation of the index API , which is also sometimes called the \"simple API\" or the \"simple repository API.\" New packages and releases will continue to appear in the HTML representation, meaning this…",
+   "source": "PyPI Blog",
+   "topic": "security",
+   "published": "2026-08-11T06:09:00+00:00",
+   "related": [],
+   "id": 245
+  },
+  {
+   "title": "Ruff v0.16.0",
+   "url": "https://astral.sh/blog/ruff-v0.16.0",
+   "summary": "The next stable version of Ruff is out now.",
+   "source": "Astral",
+   "topic": "python",
+   "published": "2026-07-23T00:00:00+00:00",
+   "related": [],
+   "id": 246
+  },
+  {
+   "title": "Releases now reject new files after 14 days",
+   "url": "https://blog.pypi.org/posts/2026-07-22-releases-now-reject-new-files-after-14-days/",
+   "summary": "The Python Package Index (PyPI) now rejects new files being uploaded to releases that are older than 14 days. This restriction was put in place to prevent old and long-stable releases from being poisoned in case publishing tokens or workflows of PyPI projects…",
+   "source": "PyPI Blog",
+   "topic": "security",
+   "published": "2026-07-22T12:00:00+00:00",
+   "related": [],
+   "id": 247
+  },
+  {
+   "title": "Planned Updates to the PyPI User Interface",
+   "url": "https://blog.pypi.org/posts/2026-07-22-ui-updates/",
+   "summary": "Over the next few months, we will be rolling out changes to the PyPI user interface, improving how we surface security signals and updating the pages where users view package details. Updates will be staged to TestPyPI and deployed to production in phases.…",
+   "source": "PyPI Blog",
+   "topic": "security",
+   "published": "2026-07-22T06:09:00+00:00",
+   "related": [],
+   "id": 248
+  },
+  {
+   "title": "Harness Engineering for Self-Improvement",
+   "url": "https://lilianweng.github.io/posts/2026-07-04-harness/",
+   "summary": "The concept of recursive self-improvement (RSI) dates back to I. J. Good (1965) , where he defined an “ultraintelligent machine” as a system that can surpass humans in all intellectual activities and design better machines to improve itself. Yudkowsky (2008)…",
+   "source": "Lilian Weng",
+   "topic": "ai",
+   "published": "2026-07-04T00:00:00+00:00",
+   "related": [],
+   "id": 249
+  },
+  {
+   "title": "Scaling Laws, Carefully",
+   "url": "https://lilianweng.github.io/posts/2026-06-24-scaling-laws/",
+   "summary": "Scaling laws are one of the most critical empirical findings in deep learning. The observation is simple in form: the training loss $L$ decreases predictably as we scale up model size $N$, dataset size $D$, and compute $C$, following a power-law curve, which…",
+   "source": "Lilian Weng",
+   "topic": "ai",
+   "published": "2026-06-24T00:00:00+00:00",
+   "related": [],
+   "id": 250
+  },
+  {
+   "title": "Pyodide 314.0 Release",
+   "url": "https://blog.pyodide.org/posts/314-release/",
+   "summary": "We are pleased to announce the Pyodide 314.0 release. This release focuses on standardization and packaging, marking a significant milestone in the Python-in-the-browser ecosystem. PEP 783 is Accepted: What Does It Mean? The acceptance of PEP 783: Emscripten…",
+   "source": "Pyodide Blog",
+   "topic": "web",
+   "published": "2026-06-09T00:00:00+00:00",
+   "related": [],
+   "id": 251
+  },
+  {
+   "title": "Vulnerability and malware checks in uv",
+   "url": "https://astral.sh/blog/uv-audit",
+   "summary": "Find vulnerabilities in your Python dependencies with uv audit and prevent installation of known malware with uv's experimental malware detection.",
+   "source": "Astral",
+   "topic": "security",
+   "published": "2026-06-08T00:00:00+00:00",
+   "related": [],
+   "id": 252
+  },
+  {
+   "title": "PyPI has completed its second audit",
+   "url": "https://blog.pypi.org/posts/2026-04-16-pypi-completes-second-audit/",
+   "summary": "In 2023 PyPI completed its first security audit , and I am proud to announce that we have now completed our second external security audit. This work was funded by the Sovereign Tech Agency , a supporter of Open Source security-related improvements,…",
+   "source": "PyPI Blog",
+   "topic": "security",
+   "published": "2026-04-16T14:00:00+00:00",
+   "related": [],
+   "id": 253
+  },
+  {
+   "title": "Open source security at Astral",
+   "url": "https://astral.sh/blog/open-source-security-at-astral",
+   "summary": "Insights and guidance from our engineering team on how Astral secures its tools.",
+   "source": "Astral",
+   "topic": "python",
+   "published": "2026-04-08T00:00:00+00:00",
+   "related": [],
+   "id": 254
+  },
+  {
+   "title": "Incident Report: LiteLLM/Telnyx supply-chain attacks, with guidance",
+   "url": "https://blog.pypi.org/posts/2026-04-02-incident-report-litellm-telnyx-supply-chain-attack/",
+   "summary": "This post will drill deeper into two recent supply chain exploits, targeting users of popular PyPI packages - litellm & telnyx . We also provide Python developers and maintainers with guidance on what they can do to prepare and protect themselves from future…",
+   "source": "PyPI Blog",
+   "topic": "security",
+   "published": "2026-04-02T06:09:00+00:00",
+   "related": [],
+   "id": 255
+  },
+  {
+   "title": "Astral to join OpenAI",
+   "url": "https://astral.sh/blog/openai",
+   "summary": "Astral has entered into an agreement to join OpenAI as part of the Codex team.",
+   "source": "Astral",
+   "topic": "python",
+   "published": "2026-03-19T00:00:00+00:00",
+   "related": [],
+   "id": 256
+  },
+  {
+   "title": "Ruff v0.15.0",
+   "url": "https://astral.sh/blog/ruff-v0.15.0",
+   "summary": "The next stable version of Ruff is out now.",
+   "source": "Astral",
+   "topic": "python",
+   "published": "2026-02-03T00:00:00+00:00",
+   "related": [],
+   "id": 257
+  },
+  {
+   "title": "Dispatch from PyPI Land: A Year (and a Half!) as the Inaugural PyPI Support Specialist",
+   "url": "https://blog.pypi.org/posts/2026-01-26-a-year-and-a-half-as-inaugural-pypi-support-specialist/",
+   "summary": "Hello there! I am Maria, the inaugural PyPI Support Specialist. I go by \"Thespi-Brain\" on GitHub. I wanted to provide a dispatch of how this past year (and a half!) has been regarding my role and PyPI. PyPI has now reached over a million users and has over…",
+   "source": "PyPI Blog",
+   "topic": "security",
+   "published": "2026-01-26T06:09:00+00:00",
+   "related": [],
+   "id": 258
+  },
+  {
+   "title": "ty: An extremely fast Python type checker and LSP",
+   "url": "https://astral.sh/blog/ty",
+   "summary": "ty is an extremely fast Python type checker and language server, written in Rust, and designed as an alternative to mypy, Pyright, and Pylance.",
+   "source": "Astral",
+   "topic": "python",
+   "published": "2025-12-16T00:00:00+00:00",
+   "related": [],
+   "id": 259
+  },
+  {
+   "title": "Pyodide 0.29 Release",
+   "url": "https://blog.pyodide.org/posts/0.29-release/",
+   "summary": "We are pleased to announce the Pyodide v0.29.0 release. This is a small feature release. toJs() and to_js() now convert dictionaries to Object instead of Map by default After much feedback from users, we changed toJs() and to_js() to convert dictionaries to…",
+   "source": "Pyodide Blog",
+   "topic": "web",
+   "published": "2025-10-20T00:00:00+00:00",
+   "related": [],
+   "id": 260
+  },
+  {
+   "title": "Python 3.14",
+   "url": "https://astral.sh/blog/python-3.14",
+   "summary": "Python 3.14 is out today along with updates for Ruff and uv.",
+   "source": "Astral",
+   "topic": "python",
+   "published": "2025-10-07T00:00:00+00:00",
+   "related": [],
+   "id": 261
+  },
+  {
+   "title": "Ruff v0.13.0",
+   "url": "https://astral.sh/blog/ruff-v0.13.0",
+   "summary": "The next stable version of Ruff is out now.",
+   "source": "Astral",
+   "topic": "python",
+   "published": "2025-09-10T00:00:00+00:00",
+   "related": [],
+   "id": 262
+  },
+  {
+   "title": "JSPI and function pointer cast handling",
+   "url": "https://blog.pyodide.org/posts/jspi-and-function-pointer-cast-handling/",
+   "summary": "In the last post , I demonstrated how to use JSPI in a simple program written for the wasm32-unknown-unknown platform. Of course, wasm32-unknown-unknown does not support the libc standard library, so it does not work for real-world code. Emscripten provides…",
+   "source": "Pyodide Blog",
+   "topic": "web",
+   "published": "2025-08-14T00:00:00+00:00",
+   "related": [],
+   "id": 263
+  },
+  {
+   "title": "Pyodide 0.28 Release",
+   "url": "https://blog.pyodide.org/posts/0.28-release/",
+   "summary": "We are pleased to announce the Pyodide v0.28.0 release. This release focused on standardizing the Pyodide platform. Defining the Pyodide ABI In October 2024, the CPython steering council approved restoring Emscripten as a tier 3 target for CPython , starting…",
+   "source": "Pyodide Blog",
+   "topic": "web",
+   "published": "2025-07-04T00:00:00+00:00",
+   "related": [],
+   "id": 264
+  },
+  {
+   "title": "Integrating JSPI with the WebAssembly C Runtime",
+   "url": "https://blog.pyodide.org/posts/jspi-with-c-runtime/",
+   "summary": "Using JSPI with C code compiled to the wasm32-unknown-unknown target",
+   "source": "Pyodide Blog",
+   "topic": "web",
+   "published": "2025-07-03T00:00:00+00:00",
+   "related": [],
+   "id": 265
+  },
+  {
+   "title": "JavaScript Promise Integration in Pyodide",
+   "url": "https://blog.pyodide.org/posts/jspi/",
+   "summary": "Solving the sync/async problem with a new web standard.",
+   "source": "Pyodide Blog",
+   "topic": "web",
+   "published": "2025-06-30T00:00:00+00:00",
+   "related": [],
+   "id": 266
+  },
+  {
+   "title": "Why We Think",
+   "url": "https://lilianweng.github.io/posts/2025-05-01-thinking/",
+   "summary": "Special thanks to John Schulman for a lot of super valuable feedback and direct edits on this post. Test time compute ( Graves et al. 2016 , Ling, et al. 2017 , Cobbe et al. 2021 ) and Chain-of-thought (CoT) ( Wei et al. 2022 , Nye et al. 2021 ), have led to…",
+   "source": "Lilian Weng",
+   "topic": "ai",
+   "published": "2025-05-01T00:00:00+00:00",
+   "related": [],
+   "id": 267
+  },
+  {
+   "title": "Pyodide 0.27 Release",
+   "url": "https://blog.pyodide.org/posts/0.27-release/",
+   "summary": "Pyodide v0.27.0 is out. This release was focused on improving the long-term stability of Pyodide. Welcome Agriya Khetarpal to the Pyodide team Agriya Khetarpal has joined as a new maintainer. Agriya has been active in the Scientific Python area and is a…",
+   "source": "Pyodide Blog",
+   "topic": "web",
+   "published": "2025-01-01T00:00:00+00:00",
+   "related": [],
+   "id": 268
+  },
+  {
+   "title": "Reward Hacking in Reinforcement Learning",
+   "url": "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/",
+   "summary": "Reward hacking occurs when a reinforcement learning (RL) agent exploits flaws or ambiguities in the reward function to achieve high rewards, without genuinely learning or completing the intended task. Reward hacking exists because RL environments are often…",
+   "source": "Lilian Weng",
+   "topic": "security",
+   "published": "2024-11-28T00:00:00+00:00",
+   "related": [],
+   "id": 269
+  },
+  {
+   "title": "Visual Low/No Code Data Preparation and Analysis Web App Built with Pyodide and React",
+   "url": "https://blog.pyodide.org/posts/pyodide-react-pandas-matplotlib-scikit/",
+   "summary": "Hello, my name is Raul Andrial and I am a software engineer located in Miami, FL, USA. I created a proof of concept web app with Pyodide that allows users to use the pandas library without needing to code but can use code if they want to. The app uses a drag…",
+   "source": "Pyodide Blog",
+   "topic": "data",
+   "published": "2024-07-27T05:39:18+00:00",
+   "related": [],
+   "id": 270
+  },
+  {
+   "title": "Extrinsic Hallucinations in LLMs",
+   "url": "https://lilianweng.github.io/posts/2024-07-07-hallucination/",
+   "summary": "Hallucination in large language models usually refers to the model generating unfaithful, fabricated, inconsistent, or nonsensical content. As a term, hallucination has been somewhat generalized to cases when the model makes mistakes. Here, I would like to…",
+   "source": "Lilian Weng",
+   "topic": "agents",
+   "published": "2024-07-07T00:00:00+00:00",
+   "related": [],
+   "id": 271
+  },
+  {
+   "title": "Pyodide 0.26 Release",
+   "url": "https://blog.pyodide.org/posts/0.26-release/",
+   "summary": "Pyodide v0.26.0 is out, including Python version 3.12, many minor improvements to the foreign function interface and to the build system, and major improvements to stack switching. It also includes a tremendous amount of foward-looking work that is not yet…",
+   "source": "Pyodide Blog",
+   "topic": "web",
+   "published": "2024-05-27T15:00:55+00:00",
+   "related": [],
+   "id": 272
+  },
+  {
+   "title": "Diffusion Models for Video Generation",
+   "url": "https://lilianweng.github.io/posts/2024-04-12-diffusion-video/",
+   "summary": "Diffusion models have demonstrated strong results on image synthesis in past years. Now the research community has started working on a harder task—using it for video generation. The task itself is a superset of the image case, since an image is a video of 1…",
+   "source": "Lilian Weng",
+   "topic": "ai",
+   "published": "2024-04-12T00:00:00+00:00",
+   "related": [],
+   "id": 273
+  },
+  {
+   "title": "marimo: a reactive Python notebook that runs in the browser",
+   "url": "https://blog.pyodide.org/posts/marimo/",
+   "summary": "Bringing a whole new meaning to \"serverless\".",
+   "source": "Pyodide Blog",
+   "topic": "web",
+   "published": "2024-04-08T00:00:00+00:00",
+   "related": [],
+   "id": 274
+  },
+  {
+   "title": "Thinking about High-Quality Human Data",
+   "url": "https://lilianweng.github.io/posts/2024-02-05-human-data-quality/",
+   "summary": "[Special thank you to Ian Kivlichan for many useful pointers (E.g. the 100+ year old Nature paper “Vox populi”) and nice feedback. 🙏 ] High-quality data is the fuel for modern data deep learning model training. Most of the task-specific labeled data comes…",
+   "source": "Lilian Weng",
+   "topic": "ai",
+   "published": "2024-02-05T00:00:00+00:00",
+   "related": [],
+   "id": 275
+  },
+  {
+   "title": "Pyodide 0.25.0 release",
+   "url": "https://blog.pyodide.org/posts/0.25-release/",
+   "summary": "Happy New Year! Pyodide 0.25 is a major release with some exciting and experimental features. This major release includes requests library support, experimental support for JS Promise integration, and build system improvements. requests Support in Pyodide For…",
+   "source": "Pyodide Blog",
+   "topic": "web",
+   "published": "2024-01-18T00:00:00+00:00",
+   "related": [],
+   "id": 276
+  },
+  {
+   "title": "Adversarial Attacks on LLMs",
+   "url": "https://lilianweng.github.io/posts/2023-10-25-adv-attack-llm/",
+   "summary": "The use of large language models in the real world has strongly accelerated by the launch of ChatGPT. We (including my team at OpenAI, shoutout to them) have invested a lot of effort to build default safe behavior into the model during the alignment process…",
+   "source": "Lilian Weng",
+   "topic": "agents",
+   "published": "2023-10-25T00:00:00+00:00",
+   "related": [],
+   "id": 277
+  },
+  {
+   "title": "Pyodide 0.24.0 release",
+   "url": "https://blog.pyodide.org/posts/0.24-release/",
+   "summary": "Pyodide 0.24 is a major release focused on fine tuning public APIs and performance. It includes a major rework of the streams APIs to be faster and more flexible. We increased the consistency of the foreign function interface. We also added micropip support…",
+   "source": "Pyodide Blog",
+   "topic": "web",
+   "published": "2023-09-13T00:00:00+00:00",
+   "related": [],
+   "id": 278
+  },
+  {
+   "title": "LLM Powered Autonomous Agents",
+   "url": "https://lilianweng.github.io/posts/2023-06-23-agent/",
+   "summary": "Building agents with LLM (large language model) as its core controller is a cool concept. Several proof-of-concepts demos, such as AutoGPT , GPT-Engineer and BabyAGI , serve as inspiring examples. The potentiality of LLM extends beyond generating well-written…",
+   "source": "Lilian Weng",
+   "topic": "agents",
+   "published": "2023-06-23T00:00:00+00:00",
+   "related": [],
+   "id": 279
+  },
+  {
+   "title": "Pyodide 0.23.0 release",
+   "url": "https://blog.pyodide.org/posts/0.23-release/",
+   "summary": "Pyodide 0.23 is a major release focused on updating CPython version to 3.11. It also brings several new features, enhancements, and bug fixes. This release includes updates to the Python standard library, deployment and build system enhancements, and new CLI…",
+   "source": "Pyodide Blog",
+   "topic": "web",
+   "published": "2023-03-31T00:00:00+00:00",
+   "related": [],
+   "id": 280
+  },
+  {
+   "title": "Prompt Engineering",
+   "url": "https://lilianweng.github.io/posts/2023-03-15-prompt-engineering/",
+   "summary": "Prompt Engineering , also known as In-Context Prompting , refers to methods for how to communicate with LLM to steer its behavior for desired outcomes without updating the model weights. It is an empirical science and the effect of prompt engineering methods…",
+   "source": "Lilian Weng",
+   "topic": "agents",
+   "published": "2023-03-15T00:00:00+00:00",
+   "related": [],
+   "id": 281
+  },
+  {
+   "title": "The Transformer Family Version 2.0",
+   "url": "https://lilianweng.github.io/posts/2023-01-27-the-transformer-family-v2/",
+   "summary": "Many new Transformer architecture improvements have been proposed since my last post on “The Transformer Family” about three years ago. Here I did a big refactoring and enrichment of that 2020 post — restructure the hierarchy of sections and improve many…",
+   "source": "Lilian Weng",
+   "topic": "ai",
+   "published": "2023-01-27T00:00:00+00:00",
+   "related": [],
+   "id": 282
+  },
+  {
+   "title": "Large Transformer Model Inference Optimization",
+   "url": "https://lilianweng.github.io/posts/2023-01-10-inference-optimization/",
+   "summary": "[Updated on 2023-01-24: add a small section on Distillation .] Large transformer models are mainstream nowadays, creating SoTA results for a variety of tasks. They are powerful but very expensive to train and use. The extremely high inference cost, in both…",
+   "source": "Lilian Weng",
+   "topic": "ai",
+   "published": "2023-01-10T17:00:00+00:00",
+   "related": [],
+   "id": 283
+  },
+  {
+   "title": "Some Math behind Neural Tangent Kernel",
+   "url": "https://lilianweng.github.io/posts/2022-09-08-ntk/",
+   "summary": "Neural networks are well known to be over-parameterized and can often easily fit data with near-zero training loss with decent generalization performance on test dataset. Although all these parameters are initialized at random, the optimization process can…",
+   "source": "Lilian Weng",
+   "topic": "ai",
+   "published": "2022-09-08T17:00:00+00:00",
+   "related": [],
+   "id": 284
+  },
+  {
+   "title": "Generalized Visual Language Models",
+   "url": "https://lilianweng.github.io/posts/2022-06-09-vlm/",
+   "summary": "Processing images to generate text, such as image captioning and visual question-answering, has been studied for years. Traditionally such systems rely on an object detection network as a vision encoder to capture visual features and then produce text via a…",
+   "source": "Lilian Weng",
+   "topic": "ai",
+   "published": "2022-06-09T22:10:30+00:00",
+   "related": [],
+   "id": 285
+  },
+  {
+   "title": "Learning with not Enough Data Part 3: Data Generation",
+   "url": "https://lilianweng.github.io/posts/2022-04-15-data-gen/",
+   "summary": "Here comes the Part 3 on learning with not enough data (Previous: Part 1 and Part 2 ). Let’s consider two approaches for generating synthetic data for training. Augmented data . Given a set of existing training samples, we can apply a variety of augmentation,…",
+   "source": "Lilian Weng",
+   "topic": "ai",
+   "published": "2022-04-15T22:10:30+00:00",
+   "related": [],
+   "id": 286
+  }
+ ]
+}

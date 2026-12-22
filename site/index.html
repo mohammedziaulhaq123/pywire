@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en" data-skin="broadsheet">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PyWire</title>
+<meta name="claude:search" content="PyWire is a news wire for Python and AI, laid out like a newspaper front page. It collects headlines from Python, web, data science, machine learning, LLM, agent and MCP sources, with a top story, a live list of the newest stories, a PyPI release radar, topic sections and search. Three themes: broadsheet, dark terminal and minimal list.">
+<meta name="description" content="The Python & AI news wire: Python, web, data, ML, LLMs, agents and MCP, collected from the sources that matter.">
+<link rel="alternate" type="application/rss+xml" title="PyWire" href="rss.xml">
+<link rel="stylesheet" href="style.css">
+<script>try{var t=new URLSearchParams(location.search).get("theme");if(t)localStorage.setItem("pywire-theme",t);document.documentElement.dataset.skin=t||localStorage.getItem("pywire-theme")||"broadsheet"}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to stories</a>
+
+<header class="masthead">
+  <div class="masthead-top wrap">
+    <span class="dateline"><span class="pulse" aria-hidden="true"></span> On the wire · <time id="today"></time></span>
+    <div class="utility">
+      <a href="data/articles.json">JSON API</a>
+      <a href="rss.xml">RSS</a>
+      <details class="themes">
+        <summary>Themes</summary>
+        <div class="theme-menu" role="menu">
+          <button data-set-theme="broadsheet" role="menuitem"><b>Broadsheet</b><span>Classic front page</span></button>
+          <button data-set-theme="terminal" role="menuitem"><b>Terminal</b><span>Dark REPL vibes</span></button>
+          <button data-set-theme="minimal" role="menuitem"><b>Minimal</b><span>Compact reading list</span></button>
+        </div>
+      </details>
+    </div>
+  </div>
+  <div class="wrap brand-row">
+    <a class="wordmark" href="./" aria-label="PyWire home"><span class="py">&gt;&gt;&gt;</span> PyWire<span class="cursor">_</span></a>
+    <p class="tagline">Python, data &amp; AI news, collected every hour.</p>
+  </div>
+  <nav class="sections wrap" aria-label="Sections" id="nav"></nav>
+</header>
+
+<main id="content" class="wrap" tabindex="-1">
+  <p class="loading">Loading the wire…</p>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <p class="health" id="health"></p>
+    <nav class="footer-nav" id="footer-nav" aria-label="Footer"></nav>
+    <p class="fine">Headlines and excerpts belong to their publishers; every story links to the original. Built with the Python standard library.</p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
